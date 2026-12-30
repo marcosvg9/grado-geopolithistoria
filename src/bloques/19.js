@@ -30,7 +30,7 @@ test:[
 ['¿Qué se reunió en Bandung?',['Países de Asia y África','Los fundadores de la OTAN','Los científicos de la bomba'],0,'Fue en 1955.'],
 ['¿Qué hizo Petrov en 1983?',['Lanzó un misil','No creyó una falsa alarma','Desertó a Occidente'],1,'Pudo evitar una catástrofe.'],
 ['¿Qué cambió Gaddis tras abrirse los archivos?',['Dejó de ser historiador','Culpó a Francia','Dio más peso a Stalin'],2,'Los documentos cambian las interpretaciones.']],
-fuentes:[['Guerra Fría. Wikipedia','https://es.wikipedia.org/wiki/Guerra_Fr%C3%ADa'],['Digital Archive. Wilson Center','https://digitalarchive.wilsoncenter.org/'],['Gaddis, J. L. (2005). La Guerra Fría'],['Westad, O. A. (2017). La Guerra Fría. Una historia mundial']]})
+fuentes:[['Guerra Fría. Wikipedia','https://es.wikipedia.org/wiki/Guerra_Fr%C3%ADa'],['Milestones 1945-1952. Oficina del Historiador, Departamento de Estado','https://history.state.gov/milestones/1945-1952'],['Gaddis, J. L. (2005). La Guerra Fría'],['Westad, O. A. (2017). La Guerra Fría. Una historia mundial']]})
 
 ampliar('19.02',{minutos:55,
 pregunta:'¿Cómo pasó China de la mayor hambruna de la historia a un crecimiento récord?',
