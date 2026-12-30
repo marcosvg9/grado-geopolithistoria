@@ -236,7 +236,7 @@ test:[
 ['¿Quién cometió el atentado de Sarajevo?',['Gavrilo Princip','Un anarquista ruso','Un oficial alemán'],0,'Era un joven serbobosnio.'],
 ['Fritz Fischer dio más responsabilidad a…',['Serbia','Alemania','Reino Unido'],1,'Usó documentos de sus archivos.'],
 ['El Reino Unido entró en guerra tras la invasión de…',['Suiza','Polonia','Bélgica'],2,'Era un país neutral.']],
-fuentes:[['Crisis de julio. Wikipedia','https://es.wikipedia.org/wiki/Crisis_de_julio'],['Causas de la Primera Guerra Mundial. Wikipedia','https://es.wikipedia.org/wiki/Causas_de_la_Primera_Guerra_Mundial'],['Clark, C. (2012). Sonámbulos'],['MacMillan, M. (2013). 1914. De la paz a la guerra']]})
+fuentes:[['Crisis de julio. Wikipedia','https://es.wikipedia.org/wiki/Crisis_de_julio'],['Primera Guerra Mundial. Wikipedia','https://es.wikipedia.org/wiki/Primera_Guerra_Mundial'],['Clark, C. (2012). Sonámbulos'],['MacMillan, M. (2013). 1914. De la paz a la guerra']]})
 
 ampliar('23.08',{minutos:45,
 pregunta:'¿Cómo se convirtió Italia en una dictadura sin un golpe clásico?',
@@ -339,4 +339,4 @@ test:[
 ['¿Quién dirigió a los partisanos yugoslavos?',['Tito','Quisling','De Gaulle'],0,'Gobernó después el país.'],
 ['Robert Paxton demostró que Vichy…',['resistió en secreto','colaboró por iniciativa propia','no existió'],1,'Usó archivos alemanes.'],
 ['La Nueve estaba formada sobre todo por…',['alemanes','italianos','republicanos españoles'],2,'Entró en París en agosto de 1944.']],
-fuentes:[['Resistencia. Museo del Holocausto de Estados Unidos','https://encyclopedia.ushmm.org/content/es/article/resistance-during-the-holocaust'],['Francia de Vichy. Wikipedia','https://es.wikipedia.org/wiki/Francia_de_Vichy'],['Paxton, R. O. (1972). La Francia de Vichy'],['Mazower, M. (2008). El imperio de Hitler']]})
+fuentes:[['Resistencia. Museo del Holocausto de Estados Unidos','https://encyclopedia.ushmm.org/content/es/article/jewish-resistance'],['Francia de Vichy. Wikipedia','https://es.wikipedia.org/wiki/Francia_de_Vichy'],['Paxton, R. O. (1972). La Francia de Vichy'],['Mazower, M. (2008). El imperio de Hitler']]})
