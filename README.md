@@ -1,10 +1,10 @@
 # Grado autodidacta de Geografía, Política e Historia
 
-Web de estudio a escala mundial, europea y española. El plan completo está en [PLAN.md](PLAN.md): 420 temas en 42 bloques y diez rutas.
+Web de estudio a escala mundial, europea y española: https://marcosvg9.github.io/grado-geopolithistoria/ El plan completo está en [PLAN.md](PLAN.md): 420 temas en 42 bloques y diez rutas.
 
 ## Qué hay en esta fase
 
-- 40 fichas completas: bloques 01 (método y fuentes), 20 (el mundo desde 1991), 30 (España desde 1939) y 33 (elecciones, partidos y opinión). El resto del índice aparece como «En preparación».
+- 60 fichas completas: bloques 01 (método y fuentes), 20 (el mundo desde 1991), 30 (España desde 1939), 33 (elecciones, partidos y opinión), 39 (Constitución e instituciones) y 40 (territorio, partidos y políticas públicas de España). El resto del índice aparece como «En preparación».
 - Atlas histórico con 18 fechas, del 3000 a. C. a 2026, y las zonas en disputa.
 - Cronología a tres bandas: mundo, Europa y España.
 - Mapas mudos de países, capitales, provincias, comunidades, ríos y relieve.
@@ -24,7 +24,7 @@ node check.mjs     # comprueba fichas, mapas, enlaces internos y secciones
 
 ## Publicación
 
-GitHub Actions comprueba cada subida. Mientras el repositorio sea privado, no publica nada. Para publicar, hazlo público, elige «GitHub Actions» en Settings > Pages y vuelve a ejecutar el flujo.
+GitHub Actions comprueba cada subida a `main` y, si todo pasa, publica la web en GitHub Pages.
 
 ## Escribir fichas
 
