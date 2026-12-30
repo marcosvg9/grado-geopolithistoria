@@ -1,0 +1,14 @@
+.crono-epocas{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.crono-epocas button{border:1px solid var(--line);background:var(--papel);border-radius:7px;padding:8px 12px;color:var(--green)}
+.crono-epocas [aria-pressed=true]{background:var(--boton);color:#fff}
+.crono input[type=search]{width:100%}
+.crono-bandas,.crono-tres{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.crono-bandas{position:sticky;top:0;background:var(--fondo);z-index:1}
+.crono-bandas h2{font-size:22px;margin:10px 0}
+.crono-fila h3{font:600 13px ui-monospace,Menlo,monospace;color:var(--gris);margin:18px 0 6px;border-top:1px solid var(--line);padding-top:10px}
+.crono-tres ul{list-style:none;margin:0;padding:0;min-width:0}
+.crono-tres li{background:var(--papel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:0 0 8px}
+.crono-tres li.foco{outline:3px solid var(--green)}
+.crono-tres p{margin:2px 0 6px}
+.crono-tres a{font-size:13px;margin-right:14px}
+@media(max-width:800px){.crono-bandas{display:none}.crono-tres{grid-template-columns:1fr;gap:0}.crono-tres ul li b:after{font:12px system-ui;color:var(--gris);margin-left:8px}.crono-tres .e-mundo b:after{content:'Mundo'}.crono-tres .e-europa b:after{content:'Europa'}.crono-tres .e-espana b:after{content:'España'}}

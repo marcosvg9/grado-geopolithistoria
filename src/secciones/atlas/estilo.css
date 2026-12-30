@@ -1,0 +1,27 @@
+.atlas h1{margin-bottom:14px}
+.atlas-mando{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.atlas-mando input[type=range]{flex:1;min-width:180px;accent-color:var(--green)}
+.atlas-mando output{font:600 26px Georgia;margin:0;min-width:130px;text-align:center}
+.atlas-mando form{display:flex;gap:6px}
+.atlas-mando form input{width:120px;padding:9px 11px;border:1px solid var(--line);border-radius:7px;background:var(--campo)}
+.atlas-filtros{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 12px}
+.atlas-filtros label{text-transform:none;letter-spacing:0;font:14px system-ui}
+.atlas-cuerpo{display:grid;grid-template-columns:1fr 250px;gap:14px}
+.atlas-cuerpo>*{min-width:0}
+aside.atlas-ficha{background:var(--papel);color:var(--tinta);border:1px solid var(--line);border-radius:10px;padding:18px}
+aside.atlas-ficha a{color:var(--green);font-size:15px}
+.atlas-ficha h3{font:22px/1.2 Georgia;margin:4px 0 8px}
+.atlas-hechos{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.atlas-hechos li{background:var(--papel);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.atlas-hechos button{border:0;background:none;padding:0;text-align:left;color:var(--green);font-weight:550}
+.atlas-lista{display:flex;flex-wrap:wrap;gap:6px;padding:0 20px 18px}
+.atlas-lista button{border:1px solid var(--line);background:var(--campo);border-radius:6px;padding:6px 10px;font-size:14px}
+.atlas .pie{font-size:14px;color:var(--gris)}
+.mapa .terr{stroke:var(--trazo);stroke-width:.6;cursor:pointer}
+.mapa .terr:hover,.mapa .terr.elegido{stroke:var(--tinta);stroke-width:2}
+.t0{fill:#d8b08c}.t1{fill:#a9c0a6}.t2{fill:#c9b7d3}.t3{fill:#e3cf94}.t4{fill:#9fbcc9}.t5{fill:#dca79b}.t6{fill:#b8c98f}.t7{fill:#c7b9a6}
+:root[data-tema=oscuro] .t0{fill:#7d5c40}:root[data-tema=oscuro] .t1{fill:#4c6650}:root[data-tema=oscuro] .t2{fill:#65557a}:root[data-tema=oscuro] .t3{fill:#7a6a38}:root[data-tema=oscuro] .t4{fill:#3f6375}:root[data-tema=oscuro] .t5{fill:#7d4a42}:root[data-tema=oscuro] .t6{fill:#5b6b38}:root[data-tema=oscuro] .t7{fill:#665a4b}
+.mapa .disputa{fill:#b3261e55;stroke:#b3261e;stroke-width:1.2;stroke-dasharray:4 3;cursor:pointer}
+.mapa .punto[role=button]{cursor:pointer}
+.mapa .punto:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+@media(max-width:800px){.atlas-cuerpo{grid-template-columns:1fr}.atlas-hechos{grid-template-columns:1fr}.atlas-mando output{min-width:100px}}

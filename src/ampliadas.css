@@ -1,0 +1,113 @@
+/* Fichas ampliadas */
+.fa sub,.fa sup{display:inline;font:inherit;font-size:.72em;line-height:0;margin:0}
+.fa p{margin:14px 0}
+.fa h2{margin:0 0 14px;scroll-margin-top:64px}
+.fa h3{font:600 18px/1.4 system-ui;margin:28px 0 8px}
+.fa section{margin:52px 0 0;scroll-margin-top:64px}
+.fa section>label:first-child{color:var(--gris);margin-bottom:6px}
+.fa code{font:.9em ui-monospace,Menlo,monospace;background:var(--suave);border-radius:4px;padding:2px 5px;overflow-wrap:anywhere}
+.fa pre code{background:none;padding:0;font:inherit}
+.fa pre{font:15px/1.6 ui-monospace,Menlo,monospace}
+.fa .clave{font-size:19px;line-height:1.6;padding:24px 28px;margin:0 0 20px}
+.fa .clave p{margin:8px 0 0}
+.fa .clave label{color:#f3c9a5}
+.fa .datos{font-size:15px;line-height:1.7;margin:0 0 4px}
+.fa .indice{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+.fa .indice button,.fa .suave{font:14px system-ui;border:1px solid var(--line);background:var(--papel);border-radius:7px;padding:8px 12px;color:var(--green)}
+.fa .indice button:hover,.fa .suave:hover{background:var(--suave)}
+.fa button:focus-visible,.fa input:focus-visible,.fa textarea:focus-visible,.fa summary:focus-visible{outline:3px solid #c9603f;outline-offset:2px}
+.fa ul,.fa ol{padding-left:22px}
+.fa li{margin:6px 0}
+.fa .ancho{overflow-x:auto;margin:18px 0}
+.fa table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5;background:var(--papel);border:1px solid var(--line)}
+.fa th,.fa td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.fa th{font:600 13px/1.4 system-ui;background:var(--suave)}
+.fa td{font-variant-numeric:tabular-nums}
+.fa figure{margin:22px 0}
+.fa figure svg{display:block;width:100%;max-width:560px;margin:auto;color:#1b2b3a;background:#fafcfb;border:1px solid var(--line);border-radius:10px;font:600 14px system-ui}
+.fa figcaption,.fa .pie{font-size:14px;line-height:1.5;color:var(--gris);margin:8px 0 0}
+.fa .nota{background:var(--suave);border-radius:8px;padding:14px 18px}
+.fa .formal{border-top:1px solid var(--line);padding:14px 0}
+.fa .formal b{display:block}
+.fa .formal div{font:17px/1.6 ui-monospace,Menlo,monospace;margin:4px 0;overflow-wrap:anywhere}
+.fa .formal p{margin:4px 0 0;font-size:16px}
+.fa .pasos{list-style:none;padding:0;counter-reset:p}
+.fa .pasos li{counter-increment:p;position:relative;padding-left:44px;margin:18px 0}
+.fa .pasos li:before{content:counter(p);position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:50%;background:#223749;color:#f3c9a5;font:600 14px/28px system-ui;text-align:center}
+.fa .pasos b{display:block}
+.fa .caja{background:var(--papel);border:1px solid var(--line);border-radius:8px;padding:20px 22px;margin:14px 0}
+.fa .caja>p:first-child{margin-top:0}
+.fa .respuesta{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.fa .respuesta input{font:16px ui-monospace,Menlo,monospace;width:150px;padding:9px 11px;border:1px solid var(--borde);border-radius:7px;background:var(--campo)}
+.fa .btn{padding:10px 15px}
+.fa .veredicto{margin:10px 0 0;font-size:15px}
+.fa .veredicto:empty{display:none}
+.fa .bien{color:var(--bien);font-weight:600}
+.fa .mal{color:var(--mal);font-weight:600}
+.fa details{margin:10px 0}
+.fa details>:not(summary){margin-left:20px;margin-right:20px}
+.fa summary{font-size:16px;line-height:1.45}
+.fa summary strong{font-weight:600}
+.fa .caja details{border:0;margin:8px 0 0;background:none}
+.fa .caja summary{padding:6px 0;color:var(--green);font-size:15px;justify-content:flex-start;gap:10px}
+.fa .caja details>:not(summary){margin-left:0;margin-right:0}
+.fa .salida{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--suave);color:var(--tinta);padding:15px;font-size:14px;margin:12px 0 0}
+.fa .quiz h3{font-size:17px;margin:26px 0 10px}
+.fa .quiz h3:first-of-type{margin-top:12px}
+.fa .quiz .opcion{font-size:16px;line-height:1.45}
+.fa .quiz .opcion[aria-pressed=true]{border-color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}
+.fa .quiz button.btn{display:inline-block;width:auto;background:var(--boton);border:0;padding:12px 17px}
+.fa .quiz .porque{font-size:15px;margin:8px 0 0}
+.fa .fuentes{font-size:16px}
+@media(max-width:800px){
+.fa .clave{font-size:17px;padding:18px}
+.fa section{margin-top:42px}
+.fa .caja{padding:16px}
+.fa table{font-size:14px}
+.fa th,.fa td{padding:8px}
+.fa .respuesta input{width:130px}
+}
+.fa textarea{white-space:pre;overflow-x:auto}
+.fa .actions button.suave{font:14px system-ui;padding:10px 13px}
+.fa .clave code{background:#ffffff1f;color:inherit}
+.fa textarea{width:100%;font:16px/1.6 system-ui;white-space:pre-wrap;background:var(--campo);color:var(--tinta);border:1px solid var(--borde);border-radius:8px;padding:14px;resize:vertical}
+.fa .pregunta{font:italic 21px/1.45 Georgia;color:var(--gris);margin:-10px 0 22px}
+.fa .falta{color:var(--gris)}
+.fa blockquote{margin:18px 0;padding:4px 20px;border-left:3px solid var(--green);font-family:Georgia}
+.fa blockquote footer{border:0;padding:0 0 10px;width:auto;margin:0;font:14px system-ui;color:var(--gris)}
+.fa .franja{list-style:none;padding:0;margin:22px 0 0;border-left:3px solid var(--line)}
+.fa .franja li{display:grid;grid-template-columns:130px 1fr;gap:14px;padding:4px 0 4px 18px;position:relative;margin:4px 0;font-size:16px;line-height:1.5}
+.fa .franja li:before{content:'';position:absolute;left:-7px;top:11px;width:11px;height:11px;border-radius:50%;background:var(--green)}
+.fa .escalas{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.fa .escalas div{background:var(--papel);border:1px solid var(--line);border-radius:8px;padding:16px;font-size:15px;line-height:1.55}
+.fa .escalas p{margin:6px 0 0}
+.e-mundo{border-top:4px solid var(--e-mundo)!important}.e-europa{border-top:4px solid var(--e-europa)!important}.e-espana{border-top:4px solid var(--e-espana)!important}
+:root{--e-mundo:#2f6f8f;--e-europa:#7a5ba6;--e-espana:#b8502f}
+:root[data-tema=oscuro]{--e-mundo:#76b7d6;--e-europa:#b79be0;--e-espana:#f0956f}
+.ordenar{padding:0!important;list-style:none;counter-reset:o}
+.ordenar li{display:flex;align-items:center;gap:8px;background:var(--papel);border:1px solid var(--line);border-radius:8px;padding:8px 10px 8px 14px;font-size:16px;line-height:1.4}
+.ordenar span{flex:1}
+.ordenar button{min-width:40px;min-height:40px;border:1px solid var(--line);border-radius:7px;background:var(--campo);color:var(--green)}
+.ordenar .right{background:var(--acierto)}.ordenar .wrong{background:var(--fallo)}
+.fa .tarjeta{display:block;width:100%;min-height:150px;background:var(--papel);border:1px solid var(--line);border-radius:10px;padding:20px 24px;text-align:center;font-size:18px;line-height:1.5}
+.fa .tarjeta small{display:block;margin-bottom:14px}
+.fa .rubrica{border:1px solid var(--line);border-radius:8px;padding:12px 18px;margin:14px 0}
+.fa .rubrica label{text-transform:none;letter-spacing:0;font:15px/1.5 system-ui;margin:8px 0}
+.fa .rubrica legend{font-weight:600;font-size:15px;padding:0 6px}
+.fa .rubrica p{margin:8px 0 0;font-size:15px;color:var(--gris)}
+.fa dt{font-weight:600;margin-top:12px}.fa dd{margin:2px 0 0;font-size:16px;line-height:1.6}
+/* Mapas */
+.mapa{position:relative}
+.mapa-marco{background:var(--mar);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.mapa svg{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none}
+.mapa path{vector-effect:non-scaling-stroke}
+.mapa .tierra{fill:var(--tierra);stroke:none}
+.mapa .pais{fill:var(--papel);stroke:var(--borde);stroke-width:.7}
+.mapa .pais.marca{fill:#e2a37f}
+:root[data-tema=oscuro] .mapa .pais.marca{fill:#8b442c}
+.mapa text{font:600 12px system-ui;fill:var(--tinta);stroke:var(--papel);stroke-width:3px;paint-order:stroke;pointer-events:none}
+.mapa .punto circle{fill:var(--green);stroke:var(--papel);stroke-width:2}
+.mapa-zoom{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:4px}
+.mapa-zoom button{width:38px;height:38px;border:1px solid var(--line);border-radius:7px;background:var(--papel);color:var(--tinta);font:18px system-ui}
+#portada svg{display:block;width:100%;margin:10px 0}
+@media(max-width:800px){.fa .escalas{grid-template-columns:1fr}.fa .franja li{grid-template-columns:1fr;gap:0}.fa .pregunta{font-size:18px}.hero h1 br{display:none}}

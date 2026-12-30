@@ -1,0 +1,23 @@
+.mudos-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.mudo{background:var(--papel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.mudo small{color:var(--gris);margin-left:8px}
+.mudos .actions label{text-transform:none;letter-spacing:0;font:14px system-ui}
+.mudos .pie{font-size:14px;color:var(--gris)}
+#mu-pregunta{position:sticky;top:0;z-index:2;background:var(--fondo);padding:6px 0;font-size:19px}
+#mu-pregunta p{margin:4px 0}
+#mu-pregunta .bien{color:var(--bien);font-weight:600}#mu-pregunta .mal{color:var(--mal);font-weight:600}
+#mu-opciones{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.mapa .vecino{fill:var(--tierra);stroke:var(--mar);stroke-width:.6}
+.mapa .suelo{fill:var(--papel);stroke:var(--line);stroke-width:.6}
+.mapa .cuadro{fill:none;stroke:var(--borde);stroke-width:1}
+.mapa .zona{fill:var(--papel);stroke:var(--borde);stroke-width:.8;cursor:pointer}
+.mapa .zona:hover{fill:var(--suave)}
+.mapa .rio{fill:none;stroke:#3f86a8;stroke-width:2.5}
+.mapa .toque{fill:none;stroke:transparent;stroke-width:16;cursor:pointer;pointer-events:stroke}
+.mapa .g-puntos .punto{cursor:pointer}
+.mapa .mini circle{fill:transparent;stroke:var(--tinta);stroke-width:1.4}
+.mapa .sitio circle{fill:var(--papel);stroke:var(--tinta)}
+.mapa .bien,.mapa .bien circle{fill:#5fae7c}.mapa .mal,.mapa .mal circle{fill:#d9704f}.mapa .aqui,.mapa .aqui circle{fill:#f0b429}
+.mapa .rio.bien,.mapa .rio.mal,.mapa .rio.aqui{fill:none;stroke-width:4.5}.mapa .rio.bien{stroke:#5fae7c}.mapa .rio.mal{stroke:#d9704f}.mapa .rio.aqui{stroke:#f0b429}
+.mapa .toque.bien,.mapa .toque.mal,.mapa .toque.aqui{fill:none}
+@media(max-width:500px){#mu-pregunta{font-size:17px}}
