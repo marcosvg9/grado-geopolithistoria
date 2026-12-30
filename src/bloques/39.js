@@ -97,7 +97,7 @@ test:[
 ['¿Cuándo reinó Felipe VI por primera vez?',['En 2014','En 2004','En 2020'],0,'Tras la abdicación de Juan Carlos I.'],
 ['El presidente alemán se parece al rey de España en que…',['hereda el cargo','tiene un papel sobre todo ceremonial','dirige el gobierno'],1,'La diferencia es que lo eligen.'],
 ['¿Quién es jefe del Gobierno en España?',['El rey','La presidencia del Congreso','El presidente del Gobierno'],2,'Dirige la política y depende del Congreso.']],
-fuentes:[['Constitución española, título II. BOE','https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229'],['Sinopsis del artículo 56. Congreso de los Diputados','https://app.congreso.es/consti/constitucion/indice/sinopsis/sinopsis.jsp?art=56&tipo=2'],['La Corona hoy. Casa de Su Majestad el Rey','https://www.casareal.es/ES/corona/Paginas/la-corona-hoy_papel-de-la-corona.aspx'],['Powell, C. (1991). El piloto del cambio. Planeta']]})
+fuentes:[['Constitución española, título II. BOE','https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229'],['Sinopsis del artículo 56. Congreso de los Diputados','https://app.congreso.es/consti/constitucion/indice/sinopsis/sinopsis.jsp?art=56&tipo=2'],['Sinopsis del artículo 64, sobre el refrendo. Congreso de los Diputados','https://app.congreso.es/consti/constitucion/indice/sinopsis/sinopsis.jsp?art=64&tipo=2'],['Powell, C. (1991). El piloto del cambio. Planeta']]})
 
 ampliar('39.04',{minutos:40,revisada:'2026-12-30',
 pregunta:'¿Por qué hay dos cámaras si casi siempre decide una?',
@@ -131,7 +131,7 @@ test:[
 ['Si un diputado deja su partido…',['conserva el escaño','lo pierde al momento','repite la elección'],0,'El escaño es de la persona, no del partido.'],
 ['¿Qué cambió en 2026?',['Se cerró el Senado','Formentera ganó un senador propio','El Congreso subió a 400'],1,'Se reformó el artículo 69.3.'],
 ['Si no se aprueban presupuestos nuevos…',['el Estado se queda sin dinero','dimite el rey','se prorrogan los anteriores'],2,'Lo dice el artículo 134.4.']],
-fuentes:[['Constitución española, título III. BOE','https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229'],['Cuántos senadores hay en España en 2026. El Folio','https://elfolio.es/cuantos-senadores-hay-en-espana-en-2026/'],['Composición y funciones del Senado. Senado de España','https://www.senado.es/web/conocersenado/temasclave/index.html'],['Consejo de Estado (2006). Informe sobre modificaciones de la Constitución española']]})
+fuentes:[['Constitución española, título III. BOE','https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229'],['Cuántos senadores hay en España en 2026. El Folio','https://elfolio.es/cuantos-senadores-hay-en-espana-en-2026/'],['Sinopsis del artículo 69, sobre el Senado. Congreso de los Diputados','https://app.congreso.es/consti/constitucion/indice/sinopsis/sinopsis.jsp?art=69&tipo=2'],['Consejo de Estado (2006). Informe sobre modificaciones de la Constitución española']]})
 
 ampliar('39.05',{minutos:45,revisada:'2026-12-30',
 pregunta:'¿Cómo se pone y cómo se quita a un presidente?',
