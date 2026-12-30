@@ -10,6 +10,7 @@ Web de estudio a escala mundial, europea y española: https://marcosvg9.github.i
 - Mapas mudos de países, capitales, provincias, comunidades, ríos y relieve.
 - Calculadora electoral con los votos reales de las generales de 2026 en las 52 circunscripciones, cuatro fórmulas de reparto y suma de mayorías.
 - Laboratorio con proyección de población, climogramas de 19 ciudades y comparación de proyecciones cartográficas.
+- Taller de fuentes: ocho documentos históricos para comentar, relatos que se contradicen y un gráfico que enseña cómo se exagera un dato.
 - Buscador, tests, repaso espaciado y copia de seguridad del progreso.
 
 ## Uso local

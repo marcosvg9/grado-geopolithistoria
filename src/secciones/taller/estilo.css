@@ -1,0 +1,24 @@
+.taller{--barra:#2a78d6}
+:root[data-tema=oscuro] .taller{--barra:#4a90e2}
+.taller a.suelto[aria-current]{background:var(--boton);color:#fff}
+.ta-elige,.ta-mandos label{display:block;text-transform:none;letter-spacing:0;font:14px system-ui;max-width:420px;margin:16px 0}
+.taller select{display:block;width:100%;margin-top:5px;padding:9px 11px;border:1px solid var(--line);border-radius:7px;background:var(--campo);color:var(--tinta);font:16px system-ui}
+.ta-dato{color:var(--gris);font-size:15px;margin-top:0}
+.ta-par{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.ta-par h3{margin-top:0}
+.ta-fila{border-top:1px solid var(--line);padding:14px 0}
+.ta-fila>p{margin:0}
+.ta-fila .actions{margin:10px 0}
+.taller .ta-fila button.acierto{background:var(--acierto)}
+.taller .ta-fila button.error{background:var(--fallo)}
+.ta-mandos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0 24px}
+.ta-mandos output{display:inline;margin:0;font:600 14px system-ui}
+.ta-mandos input{display:block;width:100%;height:36px;margin-top:5px;accent-color:var(--boton)}
+.taller .grafico{margin:18px 0}
+.taller .grafico svg{display:block;width:100%;height:auto;background:var(--papel);border:1px solid var(--line);border-radius:8px}
+.taller svg text{font:600 14px system-ui;fill:var(--tinta);text-anchor:middle}
+.taller svg .ta-anio{font-weight:400;fill:var(--gris)}
+.ta-barra{fill:var(--barra)}
+.ta-base{stroke:var(--borde);stroke-width:1.5}
+@media(max-width:600px){.taller svg text{font-size:20px}}
+.taller .caja label{display:block;text-transform:none;letter-spacing:0;font:16px/1.5 system-ui;margin-bottom:8px}
