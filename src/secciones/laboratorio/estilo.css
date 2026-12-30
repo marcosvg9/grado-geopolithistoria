@@ -1,0 +1,42 @@
+.laboratorio{--azul:#2a78d6;--rojo:#c8452c;--secano:#e9dcb8}
+:root[data-tema=oscuro] .laboratorio{--azul:#4a90e2;--rojo:#e0654a;--secano:#3b3621}
+.laboratorio a.suelto[aria-current]{background:var(--boton);color:#fff}
+.lab-mando{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px 20px;margin:18px 0}
+.lab-mando .ancha{grid-column:1/-1}
+.laboratorio .lab-mando label{text-transform:none;letter-spacing:0;font:14px system-ui}
+.lab-mando output{display:inline;margin:0;font:600 14px system-ui}
+.lab-mando select{display:block;width:100%;margin-top:5px;padding:9px 11px;border:1px solid var(--line);border-radius:7px;background:var(--campo);color:var(--tinta);font:16px system-ui}
+.lab-mando input[type=range]{display:block;width:100%;height:30px;accent-color:var(--boton)}
+.lab-mando .casilla{align-self:end;padding-bottom:10px}
+.lab-dos{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:26px;align-items:start;margin-top:14px}
+.lab-par{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:26px}
+.lab-par .grafico:only-child{max-width:720px}
+.laboratorio .grafico svg{display:block;width:100%;height:auto;background:var(--papel);border:1px solid var(--line);border-radius:8px}
+#cl-q .grafico{max-width:720px}
+.laboratorio svg text{font:13px system-ui;fill:var(--tinta)}
+.laboratorio svg .eje{fill:var(--gris)}
+.laboratorio svg .cab{font-weight:600}
+.laboratorio .azul{fill:var(--azul);background:var(--azul)}
+.laboratorio .rojo{fill:var(--rojo);background:var(--rojo)}
+.laboratorio .seco{fill:var(--secano);background:var(--secano)}
+.laboratorio .toca{fill:transparent}
+.fila:hover .toca,.laboratorio svg .toca:hover{fill:var(--tinta);fill-opacity:.08}
+.laboratorio .aro{stroke:var(--papel);stroke-width:2}
+.laboratorio .temp{fill:none;stroke:var(--rojo);stroke-width:2.5}
+.laboratorio .rejilla{stroke:var(--line);stroke-width:1}
+.laboratorio .base{stroke:var(--borde);stroke-width:1.5}
+.leyenda{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;font-size:14px}
+.cuadro{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px;border-radius:3px;border:1px solid var(--borde)}
+.laboratorio table{width:100%;border-collapse:collapse;font-size:15px}
+.laboratorio td,.laboratorio th{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;font-variant-numeric:tabular-nums}
+.laboratorio .actions .acierto{background:var(--acierto);opacity:1}
+.laboratorio svg.mundo{background:var(--mar)}
+.laboratorio svg.polar{max-width:620px;margin:auto;border-radius:50%}
+.laboratorio .suelo{fill:var(--tierra);stroke:var(--borde);stroke-width:.4}
+.laboratorio .red{fill:none;stroke:var(--borde);stroke-width:.4;opacity:.6}
+.laboratorio .circulo{fill:var(--rojo);fill-opacity:.35;stroke:var(--rojo);stroke-width:.8}
+.laboratorio .origen{fill:none;stroke:var(--rojo);stroke-width:1.2;stroke-dasharray:3 2}
+.laboratorio .viajero{fill:var(--rojo);fill-opacity:.65;stroke:var(--rojo);stroke-width:.6}
+.laboratorio .ecuador{stroke:var(--gris);stroke-width:.6;stroke-dasharray:4 3}
+.laboratorio .pie{font-size:14px;color:var(--gris)}
+@media(max-width:800px){.lab-dos{grid-template-columns:minmax(0,1fr)}.laboratorio svg text{font-size:17px}.laboratorio .grafico h3{margin-bottom:0}}

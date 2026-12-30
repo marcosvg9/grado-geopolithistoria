@@ -4,11 +4,12 @@ Web de estudio a escala mundial, europea y española: https://marcosvg9.github.i
 
 ## Qué hay en esta fase
 
-- 60 fichas completas: bloques 01 (método y fuentes), 20 (el mundo desde 1991), 30 (España desde 1939), 33 (elecciones, partidos y opinión), 39 (Constitución e instituciones) y 40 (territorio, partidos y políticas públicas de España). El resto del índice aparece como «En preparación».
+- 90 fichas completas: bloques 01 (método y fuentes), 02 (mapas), 11 (España física), 12 (España humana y regional), 20 (el mundo desde 1991), 30 (España desde 1939), 33 (elecciones, partidos y opinión), 39 (Constitución e instituciones) y 40 (territorio, partidos y políticas públicas de España). El resto del índice aparece como «En preparación».
 - Atlas histórico con 18 fechas, del 3000 a. C. a 2026, y las zonas en disputa.
 - Cronología a tres bandas: mundo, Europa y España.
 - Mapas mudos de países, capitales, provincias, comunidades, ríos y relieve.
 - Calculadora electoral con los votos reales de las generales de 2026 en las 52 circunscripciones, cuatro fórmulas de reparto y suma de mayorías.
+- Laboratorio con proyección de población, climogramas de 19 ciudades y comparación de proyecciones cartográficas.
 - Buscador, tests, repaso espaciado y copia de seguridad del progreso.
 
 ## Uso local
