@@ -31,15 +31,17 @@ async function estado(url){
 // Ocho sitios a la vez y, dentro de cada uno, las páginas de una en una para no molestar.
 const sitios=[...Map.groupBy(donde.keys(),u=>new URL(u).host).values()].sort((a,b)=>b.length-a.length),rotas=[],dudosas=[]
 await Promise.all(Array.from({length:8},async()=>{
-  for(let lista;lista=sitios.shift();)for(const url of lista){
-    const e=await estado(url)
+  for(let lista;lista=sitios.shift();){let seguidas=0;for(const url of lista){
+    // Si un sitio deja de contestar tres veces seguidas, está limitando al programa: el resto queda para mirar a mano.
+    const e=seguidas<3?await estado(url):'sin respuesta'
+    seguidas=e==='sin respuesta'?seguidas+1:0
     if([404,410,'el dominio no existe'].includes(e))rotas.push([url,e])
     else if(e==='sin respuesta')dudosas.push([url,e])
-    await new Promise(r=>setTimeout(r,300))
-  }
+    if(seguidas<3)await new Promise(r=>setTimeout(r,300))
+  }}
 }))
 const hoy=Date.now(),viejas=[]
-for(const f of readdirSync(new URL('src/bloques',raiz)))for(const m of readFileSync(new URL('src/bloques/'+f,raiz),'utf8').matchAll(/^ampliar\('(\d\d\.\d\d)',\{\nrevisada:'(\d{4}-\d\d-\d\d)'/gm))
+for(const f of readdirSync(new URL('src/bloques',raiz)))for(const m of readFileSync(new URL('src/bloques/'+f,raiz),'utf8').matchAll(/^ampliar\('(\d\d\.\d\d)',\{\n?(?:minutos:\d+,)?\s*revisada:'(\d{4}-\d\d-\d\d)'/gm))
   if(hoy-Date.parse(m[2])>183*864e5)viejas.push(m[1]+', revisada el '+m[2])
 const lineas=(t,l)=>l.length?`## ${t}\n\n${l.join('\n')}\n\n`:''
 const informe=`# Revisión de enlaces\n\n${donde.size} direcciones. ${rotas.length} rotas.\n\n`+
