@@ -19,3 +19,16 @@
 .el-suma i{position:absolute;left:50.14%;top:0;bottom:0;border-left:2px dashed var(--tinta)}
 .electoral .pie{font-size:14px;color:var(--gris)}
 @media(max-width:480px){.electoral td,.electoral th{padding:8px 5px}.el-votos input{min-width:76px;padding:7px 6px}}
+.el-pasos{padding-left:22px;line-height:1.55}
+.electoral .el-lugar{display:flex;flex-direction:column;gap:5px;text-transform:none;letter-spacing:0;font:14px system-ui;margin:12px 0}
+.el-lugar select{padding:9px 11px;border:1px solid var(--line);border-radius:7px;background:var(--campo);color:var(--tinta);font:16px system-ui;max-width:100%}
+.electoral button.suelto[aria-pressed=true]{background:var(--boton);color:#fff}
+.electoral .crono-epocas .suelto{margin-bottom:4px}
+.el-leyenda{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;font:14px system-ui}
+.el-leyenda i{display:inline-block;width:13px;height:13px;border-radius:3px;border:1px solid var(--borde);margin-right:7px;vertical-align:-2px}
+.mapa .zona.elegido,.mapa .el-mini.elegido{stroke:var(--tinta);stroke-width:2.4}
+.mapa .el-mini{stroke:var(--tinta);stroke-width:.3;cursor:pointer}
+#pa-detalle table td:nth-child(3){width:50%}
+.electoral h3{margin:14px 0 6px}
+.electoral .crono-epocas{justify-content:flex-start;gap:8px}
+#pa-detalle td:nth-child(2){white-space:nowrap}

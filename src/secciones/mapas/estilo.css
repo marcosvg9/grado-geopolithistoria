@@ -21,3 +21,11 @@
 .mapa .rio.bien,.mapa .rio.mal,.mapa .rio.aqui{fill:none;stroke-width:4.5}.mapa .rio.bien{stroke:#5fae7c}.mapa .rio.mal{stroke:#d9704f}.mapa .rio.aqui{stroke:#f0b429}
 .mapa .toque.bien,.mapa .toque.mal,.mapa .toque.aqui{fill:none}
 @media(max-width:500px){#mu-pregunta{font-size:17px}}
+.mu-lista{list-style:none;padding:0;margin:0 0 18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px}
+.mu-lista button{width:100%;height:100%;text-align:left;background:var(--papel);color:var(--tinta);border:1px solid var(--line);border-radius:7px;padding:9px 12px;font:15px system-ui;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.mu-lista button span{color:var(--gris);font-size:14px}
+.mu-lista button[aria-pressed=true]{outline:2px solid #f0b429;outline-offset:-1px}
+.mudos h2 small{font-weight:400}
+.mapa .cuadro.lleno{fill:var(--mar)}
+/* Los botones van debajo para no tapar lugares que hay que pulsar. */
+.mudos .mapa-zoom,.electoral .mapa-zoom{position:static;flex-direction:row;justify-content:flex-end;padding:6px}

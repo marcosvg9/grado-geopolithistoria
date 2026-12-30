@@ -17,7 +17,7 @@ const tema=(id,t)=>{temas[id]=t}
 for(const [id,k,n,caja] of zonas){
   const fondo=()=>capas.paises.map(p=>({anillos:p[5],clase:'vecino'}))
   tema('paises-'+id,{grupo:'Países',nombre:n,caja,capa:'capa-paises',fondo,que:x=>x.nombre,elementos:()=>paisesDe(k).map(p=>({nombre:p[1],anillos:p[5]}))})
-  tema('capitales-'+id,{grupo:'Capitales',nombre:n,caja,capa:'capa-paises',fondo,que:x=>x.capital,elementos:()=>paisesDe(k).filter(p=>capitales[p[0]]).map(p=>({nombre:p[1],capital:capitales[p[0]],anillos:p[5]}))})
+  tema('capitales-'+id,{capitales:true,grupo:'Capitales',nombre:n,caja,capa:'capa-paises',fondo,que:x=>x.capital,elementos:()=>paisesDe(k).filter(p=>capitales[p[0]]).map(p=>({nombre:p[1],capital:capitales[p[0]],anillos:p[5]}))})
 }
 const fondoEspana=()=>capas.espana.vecinos.map(a=>({anillos:a,clase:'vecino'}))
 const deEspana={caja:cajaEspana,capa:'capa-espana',region:true,fondo:fondoEspana,que:x=>x.nombre}
@@ -29,7 +29,32 @@ tema('relieve-espana',{...deEspana,caja:[-9.6,35.8,3.6,43.9],grupo:'España',nom
 const fondoMundo=()=>capas.paises.map(p=>({anillos:p[5],clase:'suelo'}))
 for(const [id,nombre,l] of [['relieve-mundo','Relieve',relieveMundo],['estrechos','Estrechos y canales',estrechos]])
   tema(id,{grupo:'Mundo',nombre,caja:[-180,-58,180,80],capa:'capa-paises',fondo:fondoMundo,que:x=>x.nombre,elementos:()=>l.map(([nombre,lon,lat])=>({nombre,lon,lat}))})
-seccion('mapas',{menu:'Mapas mudos',orden:30,pintar(ruta){
+// Estados, regiones, provincias o prefecturas de otros países. Las capas las prepara herramientas/divisiones.mjs.
+const paisesDivididos=[
+  ['alemania','Alemania','Los 16 estados federados',[5.6,47.1,15.4,55.2],'DEU','41.01'],
+  ['francia-regiones','Francia','Las 18 regiones',[-9.9,41.2,10.2,51.3],'FRA','41.03'],
+  ['francia','Francia','Los 101 departamentos',[-9.9,41.2,10.2,51.3],'FRA','41.03'],
+  ['reino-unido','Reino Unido','Las 4 naciones y las 9 regiones inglesas',[-9.2,49.7,2.4,61],'GBR','41.05'],
+  ['italia','Italia','Las 20 regiones',[6.3,36.2,18.8,47.3],'ITA','41.07'],
+  ['polonia','Polonia','Los 16 voivodatos',[13.8,48.8,24.4,55],'POL','41.09'],
+  ['estados-unidos','Estados Unidos','Los 50 estados y la capital',[-127.2,22.4,-62.5,50],'USA','42.01'],
+  ['china','China','Provincias, regiones autónomas y municipios',[73,16.8,136,54],'CHN','42.03'],
+  ['india','India','Los 28 estados y 8 territorios',[67.5,6.3,97.8,37.3],'IND','42.05'],
+  ['brasil','Brasil','Los 26 estados y el Distrito Federal',[-74.5,-34.2,-34,5.6],'BRA','42.07'],
+  ['japon','Japón','Las 47 prefecturas',[128.6,30,146.4,46],'JPN','42.09']]
+const divisiones={}
+for(const [id,pais,nombre,caja,codigo,ficha] of paisesDivididos){
+  const capa='div-'+id,d=()=>capas[capa]
+  const t={grupo:pais,caja,capa:'capa-paises',otra:'capa-'+capa,region:id!=='china',ficha,razon:id==='reino-unido'?1.15:['alemania','italia','india','brasil','japon'].includes(id)?.95:{'estados-unidos':.6,china:.72}[id]||0,
+    fondo:()=>capas.paises.filter(p=>p[0]!==codigo&&!(id==='china'&&['HKG','MAC'].includes(p[0]))).map(p=>({anillos:p[5],clase:'vecino'})),cuadros:()=>d().cuadros}
+  divisiones[id]=t
+  tema(id,{...t,nombre,que:x=>x.nombre,elementos:()=>d().e.map(([nombre,capital,zona,anillos])=>({nombre,capital,zona,anillos}))})
+  // Se pregunta por las capitales que no se llaman como su territorio y no se repiten.
+  if(!['reino-unido'].includes(id))tema(id+'-capitales',{...t,capitales:true,nombre:id==='francia'?'Prefecturas de los departamentos':'Capitales',que:x=>x.capital,
+    elementos:()=>d().e.filter(x=>x[1]&&d().e.filter(y=>y[1]===x[1]).length===1).map(([nombre,capital,zona,anillos])=>({nombre,capital,zona,anillos}))})
+}
+const enlacesMapa=id=>paisesDivididos.filter(p=>p[5]===id)
+seccion('mapas',{divisiones,temas,ficha:id=>enlacesMapa(id).length?`<p class="mas">${enlacesMapa(id).map(p=>`<a href="#mapas/${p[0]}/estudia">${p[2]} en el mapa mudo →</a>`).join('<br>')}</p>`:'',menu:'Mapas mudos',orden:30,pintar(ruta){
   const [id,modo]=ruta.split('/')
   if(!Object.hasOwn(temas,id))return portadaMapas()
   const t=temas[id],faltan=[t.capa,t.otra].filter(Boolean)
@@ -41,20 +66,23 @@ seccion('mapas',{menu:'Mapas mudos',orden:30,pintar(ruta){
 }})
 function portadaMapas(){
   const marcas=leerSeccion('mapas')
-  main.innerHTML=`<div class="mudos"><h1>Mapas mudos</h1><p>En <strong>Localiza</strong> lees un nombre y lo buscas en el mapa. En <strong>Nombra</strong> ves un lugar marcado y eliges su nombre entre cuatro; se puede hacer solo con el teclado. Lo que falles vuelve a salir.</p>
-  ${[...Map.groupBy(Object.entries(temas),([,t])=>t.grupo)].map(([g,l])=>`<h2>${g}</h2><div class="mudos-lista">${l.map(([id,t])=>`<div class="mudo"><strong>${t.nombre}</strong><span><a href="#mapas/${id}/localiza">Localiza</a>${marca(marcas[id+'/localiza'])}</span><span><a href="#mapas/${id}/nombra">Nombra</a>${marca(marcas[id+'/nombra'])}</span></div>`).join('')}</div>`).join('')}
-  <p class="pie">Países: los 193 miembros de la ONU, el Vaticano, Palestina, Kosovo y Taiwán. Los dos últimos no son miembros y solo los reconoce una parte de los Estados. El Sáhara Occidental aparece sin preguntarse porque su estatuto está pendiente. En capitales no se preguntan las de Israel y Palestina, que dependen de quién las reconozca. Guinea Ecuatorial cambió la suya de Malabo a Ciudad de la Paz en enero de 2026. De Sudáfrica se pregunta Pretoria y de Bolivia, Sucre. Somalilandia y el norte de Chipre van unidos a Somalia y Chipre. Mapas: Natural Earth.</p></div>`
+  main.innerHTML=`<div class="mudos"><h1>Mapas mudos</h1><p>En <strong>Localiza</strong> lees un nombre y lo buscas en el mapa. En <strong>Estudia</strong> tocas el mapa y ves cada nombre, para aprenderlo antes de jugar. En <strong>Nombra</strong> ves un lugar marcado y eliges su nombre entre cuatro; se puede hacer solo con el teclado. Lo que falles vuelve a salir.</p>
+  ${[...Map.groupBy(Object.entries(temas),([,t])=>t.grupo)].map(([g,l])=>`<h2>${g}</h2><div class="mudos-lista">${l.map(([id,t])=>`<div class="mudo"><strong>${t.nombre}</strong><span><a href="#mapas/${id}/estudia">Estudia</a></span><span><a href="#mapas/${id}/localiza">Localiza</a>${marca(marcas[id+'/localiza'])}</span><span><a href="#mapas/${id}/nombra">Nombra</a>${marca(marcas[id+'/nombra'])}</span></div>`).join('')}</div>`).join('')}
+  <p class="pie">Países: los 193 miembros de la ONU, el Vaticano, Palestina, Kosovo y Taiwán. Los dos últimos no son miembros y solo los reconoce una parte de los Estados. El Sáhara Occidental aparece sin preguntarse porque su estatuto está pendiente. En capitales no se preguntan las de Israel y Palestina, que dependen de quién las reconozca. Guinea Ecuatorial cambió la suya de Malabo a Ciudad de la Paz en enero de 2026. De Sudáfrica se pregunta Pretoria y de Bolivia, Sucre. Somalilandia y el norte de Chipre van unidos a Somalia y Chipre. Mapas: Natural Earth.</p>
+  <p class="pie">Territorios de cada país: los que están lejos se dibujan dentro de un recuadro y a otra escala, como Alaska, Hawái, Okinawa o los departamentos franceses de ultramar. En los mapas de China y de la India se pinta quién controla cada zona de hecho; las dos se disputan Arunachal Pradesh y Aksai Chin, y la India y Pakistán, Cachemira. China reclama también Taiwán, que tiene su propio Gobierno. En capitales no se preguntan los territorios que se llaman igual que su capital ni las capitales compartidas.</p></div>`
 }
 const marca=m=>m?`<small>${m[0]} de ${m[1]} a la primera</small>`:''
 function jugarMapa(id,modo){
+  if(modo==='estudia')return estudiarMapa(id)
   modo=modo==='nombra'?'nombra':'localiza'
   const t=temas[id],todos=t.elementos(),corta=todos.length>14
   main.innerHTML=`<div class="mudos"><a href="#mapas">← Mapas mudos</a><h1>${t.grupo} · ${t.nombre}</h1>
-  <div class="actions"><a class="suelto" href="#mapas/${id}/${modo==='nombra'?'localiza':'nombra'}">Cambiar a ${modo==='nombra'?'Localiza':'Nombra'}</a>${corta?`<label><input type="checkbox" id="mu-todas"> Jugar con los ${todos.length}</label>`:''}<span id="mu-cuenta" class="pie"></span></div>
+  <div class="actions"><a class="suelto" href="#mapas/${id}/estudia">Estudiar el mapa</a><a class="suelto" href="#mapas/${id}/${modo==='nombra'?'localiza':'nombra'}">Cambiar a ${modo==='nombra'?'Localiza':'Nombra'}</a>${corta?`<label><input type="checkbox" id="mu-todas"> Jugar con los ${todos.length}</label>`:''}<span id="mu-cuenta" class="pie"></span></div>
   <div id="mu-pregunta" role="status"></div><div id="mu-mapa"></div><div id="mu-opciones"></div></div>`
   let cola,actual,intentos,primeras,total,falladas,parado=0
-  const m=crearMapa($('#mu-mapa'),{proy:t.region?proyRegion((t.caja[1]+t.caja[3])/2):proyDe(t),caja:t.caja,titulo:'Mapa mudo: '+t.nombre,razon:innerWidth<800?.95:.62,alPulsar(el){if(modo==='localiza')probar(+el.dataset.i)}})
+  const m=crearMapa($('#mu-mapa'),{proy:t.region?proyRegion((t.caja[1]+t.caja[3])/2):proyDe(t),caja:t.caja,titulo:'Mapa mudo: '+t.nombre,razon:t.razon||(innerWidth<800?.95:.62),alPulsar(el){if(modo==='localiza')probar(+el.dataset.i)}})
   m.pintar('fondo',t.fondo(),{titulos:false})
+  if(t.cuadros)m.pintar('cuadro',t.cuadros().map(a=>({anillos:[a],clase:'cuadro lleno'})),{titulos:false})
   if(t.cuadro)m.pintar('cuadro',[{anillos:[[-670,1715,280,0,0,135,-280,0,0,-135]],clase:'cuadro'}],{titulos:false})
   const zonasEl=todos.map((x,i)=>({...x,i,clase:'zona'}))
   if(todos[0].lineas){
@@ -79,10 +107,10 @@ function jugarMapa(id,modo){
     if(!cola.length)return fin()
     actual=cola[0];intentos=0
     $('#mu-cuenta').textContent=`Quedan ${cola.length}`
-    if(modo==='localiza')$('#mu-pregunta').innerHTML=`<p>${t.grupo==='Capitales'?'¿Qué país tiene por capital':'Pulsa'} <strong>${faEscapar(t.que(todos[actual]))}</strong>${t.grupo==='Capitales'?'?':''}</p>`
+    if(modo==='localiza')$('#mu-pregunta').innerHTML=`<p>${t.capitales?`¿Qué ${t.region===undefined&&!t.ficha?'país':'territorio'} tiene por capital`:'Pulsa'} <strong>${faEscapar(t.que(todos[actual]))}</strong>${t.capitales?'?':''}</p>`
     else{
       poner(actual,'aqui')
-      $('#mu-pregunta').innerHTML=`<p>${t.grupo==='Capitales'?`¿Cuál es la capital de <strong>${faEscapar(todos[actual].nombre)}</strong>?`:'¿Qué lugar está marcado?'}</p>`
+      $('#mu-pregunta').innerHTML=`<p>${t.capitales?`¿Cuál es la capital de <strong>${faEscapar(todos[actual].nombre)}</strong>?`:'¿Qué lugar está marcado?'}</p>`
       const otras=faBarajar(todos.map((_,i)=>i).filter(i=>i!==actual)).slice(0,3)
       $('#mu-opciones').innerHTML=faBarajar([actual,...otras]).map(i=>`<button class="suelto" data-o="${i}">${faEscapar(t.que(todos[i]))}</button>`).join('')
       $('#mu-opciones').querySelectorAll('button').forEach(b=>b.onclick=()=>probar(+b.dataset.o,b))
@@ -95,7 +123,7 @@ function jugarMapa(id,modo){
       cola.shift()
       quitar('mal');quitar('aqui');poner(actual,'bien')
       const x=todos[actual]
-      $('#mu-pregunta').innerHTML=`<p><span class="bien">✓ ${faEscapar(t.grupo==='Capitales'?`${x.capital}, capital de ${x.nombre}`:x.nombre)}.</span></p>`
+      $('#mu-pregunta').innerHTML=`<p><span class="bien">✓ ${faEscapar(t.capitales?`${x.capital}, capital de ${x.nombre}`:x.nombre)}.</span></p>`
       parado=setTimeout(()=>{parado=0;if($('#mu-mapa'))siguiente()},900)
       return
     }
@@ -103,7 +131,7 @@ function jugarMapa(id,modo){
     falladas.add(actual)
     if(boton){boton.disabled=true}else poner(i,'mal')
     const pista=intentos>=(boton?2:3)
-    $('#mu-pregunta').innerHTML=`<p><span class="mal">${boton?'No es':'Eso es'} ${faEscapar(boton?t.que(todos[i]):todos[i].nombre)}.</span> ${pista&&!boton?'Está marcado en el mapa. Púlsalo para seguir: ':'Prueba otra vez: '}<strong>${faEscapar(boton?(t.grupo==='Capitales'?todos[actual].nombre:'lugar marcado'):t.que(todos[actual]))}</strong></p>`
+    $('#mu-pregunta').innerHTML=`<p><span class="mal">${boton?'No es':'Eso es'} ${faEscapar(boton?t.que(todos[i]):todos[i].nombre)}.</span> ${pista&&!boton?'Está marcado en el mapa. Púlsalo para seguir: ':'Prueba otra vez: '}<strong>${faEscapar(boton?(t.capitales?todos[actual].nombre:'lugar marcado'):t.que(todos[actual]))}</strong></p>`
     if(pista&&!boton)poner(actual,'aqui')
     if(intentos===1)cola.push(actual) // Vuelve a salir al final.
   }
@@ -119,6 +147,33 @@ function jugarMapa(id,modo){
   const otra=cleanup
   cleanup=()=>{clearTimeout(parado);otra()}
   empezar()
+}
+// Mapa con los nombres puestos y una lista. Al tocar un lugar se marca en los dos sitios.
+function estudiarMapa(id){
+  const t=temas[id],todos=t.elementos(),zonas=[...Map.groupBy(todos.map((x,i)=>({...x,i})),x=>x.zona||'')]
+  main.innerHTML=`<div class="mudos"><a href="#mapas">← Mapas mudos</a><h1>${t.grupo} · ${t.nombre}</h1>
+  <p>Toca un lugar del mapa o de la lista. Acerca el mapa para ver más nombres.</p>
+  <div class="actions"><a class="btn" href="#mapas/${id}/localiza">Localiza</a><a class="suelto" href="#mapas/${id}/nombra">Nombra</a>${t.ficha?`<a class="suelto" href="#${t.ficha}">Leer la ficha</a>`:''}</div>
+  <div id="mu-pregunta" role="status"><p>${todos.length} lugares.</p></div><div id="mu-mapa"></div>
+  ${zonas.map(([z,l])=>`${zonas.length>1?`<h2>${faEscapar(z)} <small class="pie">${l.length}</small></h2>`:''}<ul class="mu-lista">${l.map(x=>`<li><button data-l="${x.i}"><strong>${faEscapar(x.nombre)}</strong>${x.capital?`<span>${faEscapar(x.capital)}</span>`:''}</button></li>`).join('')}</ul>`).join('')}</div>`
+  const m=crearMapa($('#mu-mapa'),{proy:t.region?proyRegion((t.caja[1]+t.caja[3])/2):proyDe(t),caja:t.caja,titulo:t.grupo+': '+t.nombre,razon:t.razon||(innerWidth<800?.95:.62),alPulsar:el=>elegir(+el.dataset.i)})
+  m.pintar('fondo',t.fondo(),{titulos:false})
+  if(t.cuadros)m.pintar('cuadro',t.cuadros().map(a=>({anillos:[a],clase:'cuadro lleno'})),{titulos:false})
+  if(t.cuadro)m.pintar('cuadro',[{anillos:[[-670,1715,280,0,0,135,-280,0,0,-135]],clase:'cuadro'}],{titulos:false})
+  const zonasEl=todos.map((x,i)=>({...x,i,clase:'zona'})),texto=x=>t.capitales?x.capital:x.nombre
+  if(todos[0].lineas){
+    m.rotular(m.pintar('lineas',zonasEl.map(x=>({nombre:x.nombre,anillos:x.lineas,i:x.i,clase:'rio'})),{linea:true}).map(f=>({t:f.nombre,caja:f.caja,siempre:true})))
+    m.pintar('toque',zonasEl.map(x=>({nombre:x.nombre,anillos:x.lineas,i:x.i,clase:'toque'})),{linea:true})
+  }else if(todos[0].anillos)m.rotular(m.pintar('zonas',zonasEl).map(f=>({t:texto(f),caja:f.caja,siempre:false})))
+  else m.marcar(zonasEl.map(x=>({lon:x.lon,lat:x.lat,i:x.i,rotulo:x.nombre,clase:'sitio'})))
+  function elegir(i){
+    const x=todos[i]
+    m.svg.querySelectorAll('.aqui').forEach(e=>e.classList.remove('aqui'))
+    m.svg.querySelectorAll(`[data-i="${i}"]`).forEach(e=>e.classList.add('aqui'))
+    main.querySelectorAll('.mu-lista button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===i))
+    $('#mu-pregunta').innerHTML=`<p><strong>${faEscapar(x.nombre)}</strong>${x.capital?` · capital: ${faEscapar(x.capital)}`:''}${x.zona&&zonas.length>1?` · ${faEscapar(x.zona)}`:''}</p>`
+  }
+  main.querySelectorAll('.mu-lista button').forEach(b=>b.onclick=()=>{elegir(+b.dataset.l);if(b.getBoundingClientRect().top>innerHeight*.6)$('#mu-pregunta').scrollIntoView({block:'start'})})
 }
 // Los mapas de un continente se centran en él para que no salgan inclinados.
 function proyDe(t){

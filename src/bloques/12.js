@@ -244,7 +244,7 @@ test:[
 ['La capacidad de carga…',['es igual en todas partes','depende del lugar y del momento','la fija la ONU'],1,'Incluye lo que los vecinos aceptan.'],
 ['Los servicios a empresas se concentran en…',['Soria y Teruel','la costa','Madrid y Barcelona'],2,'Buscan estar cerca de las sedes.'],
 ['¿Qué se vio en 2020?',['El riesgo de depender del turismo','Que el turismo no importa','Un récord de llegadas'],0,'Las islas sufrieron las mayores caídas.']],
-fuentes:[['Cuenta satélite del turismo 2025. INE','https://www.ine.es/dyngs/Prensa/CSTE2025.pdf'],['Turistas y gasto hasta octubre de 2026. Herqles','https://herqles.com/2026/12/02/turistas-espana-octubre-gasto-record/'],['Encuesta de población activa, tercer trimestre de 2026. Ministerio de Trabajo','https://www.mites.gob.es/ficheros/ministerio/sec_trabajo/analisis_mercado_trabajo/EPA/2026/Tercer_trimestre/EPA-2026-T3-MITES-SGEAS.pdf'],['Pack, S. D. (2009). La invasión pacífica: los turistas y la España de Franco. Turner']]})
+fuentes:[['Cuenta satélite del turismo 2025. INE','https://www.ine.es/dyngs/Prensa/CSTE2025.htm'],['Turistas y gasto hasta octubre de 2026. Herqles','https://herqles.com/2026/12/02/turistas-espana-octubre-gasto-record/'],['Encuesta de población activa, tercer trimestre de 2026. Ministerio de Trabajo','https://www.mites.gob.es/ficheros/ministerio/sec_trabajo/analisis_mercado_trabajo/EPA/2026/Tercer_trimestre/EPA-2026-T3-MITES-SGEAS.pdf'],['Pack, S. D. (2009). La invasión pacífica: los turistas y la España de Franco. Turner']]})
 
 ampliar('12.08',{minutos:40,revisada:'2026-12-30',
 pregunta:'¿Está cerca un lugar que tiene AVE pero no autobús?',

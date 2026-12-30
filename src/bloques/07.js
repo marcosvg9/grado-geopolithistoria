@@ -321,7 +321,7 @@ test:[
 ['¿Qué hace por sí sola una tasa pequeña?',['Recauda más que reduce visitas','Vacía por completo la ciudad','Prohíbe los pisos turísticos'],0,'Mucha gente viaja igual.'],
 ['¿Quién es un excursionista?',['El que siempre va a la montaña','El que no pasa allí la noche','El que viaja sin equipaje'],1,'Se cuenta aparte del turista.'],
 ['¿Qué enseñó 2020?',['Que el turismo no usa trabajadores','Que solo el buen tiempo mueve los viajes','Que depender de una actividad es frágil'],2,'Los ingresos desaparecieron de golpe.']],
-fuentes:[['Llegadas de turistas en 2025. ONU Turismo','https://www.untourism.int/es/news/el-incremento-en-un-4-de-las-llegadas-de-turistas-internacionales-refleja-la-fuerte-demanda-de-viajes-en-todo-el-mundo'],['Frontur, octubre de 2026. INE','https://ine.es/dyngs/Prensa/FRONTUR1026.htm'],['Cuenta satélite del turismo, 2025. INE','https://www.ine.es/dyngs/Prensa/CSTE2025.pdf'],['Butler, R. (1980). The concept of a tourist area cycle of evolution']]})
+fuentes:[['Llegadas de turistas en 2025. ONU Turismo','https://www.untourism.int/es/news/el-incremento-en-un-4-de-las-llegadas-de-turistas-internacionales-refleja-la-fuerte-demanda-de-viajes-en-todo-el-mundo'],['Frontur, octubre de 2026. INE','https://ine.es/dyngs/Prensa/FRONTUR1026.htm'],['Cuenta satélite del turismo, 2025. INE','https://www.ine.es/dyngs/Prensa/CSTE2025.htm'],['Butler, R. (1980). The concept of a tourist area cycle of evolution']]})
 
 ampliar('07.10',{minutos:40,revisada:'2026-12-30',
 pregunta:'¿Dónde está la nube?',
