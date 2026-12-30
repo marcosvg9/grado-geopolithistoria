@@ -263,7 +263,7 @@ test:[
 ['Vivir en una zona con cobertura…',['equivale a usar internet','no garantiza usar internet','solo importa en países ricos'],1,'También cuentan el precio, la formación y el idioma.'],
 ['La Unión Europea destaca por…',['fabricar la mayoría de los chips avanzados','tener las mayores redes sociales','regular la tecnología'],2,'Datos, plataformas e inteligencia artificial tienen reglamentos propios.'],
 ['¿Por qué son estratégicos los chips de Taiwán?',['Porque allí se fabrican los más avanzados','Porque son los más baratos y sencillos','Porque pertenecen a la ONU'],0,'Esa concentración preocupa a Washington, Pekín y Bruselas.']],
-fuentes:[['Facts and Figures 2026. Unión Internacional de Telecomunicaciones','https://www.itu.int/en/ITU-D/Statistics/pages/facts/default.aspx'],['Breve historia de la web. CERN (en inglés)','https://home.cern/science/computing/birth-web/short-history-web'],['Reglamento General de Protección de Datos. BOE','https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807'],['Castells, M. (2009). Comunicación y poder. Alianza']]})
+fuentes:[['Facts and Figures 2026. Unión Internacional de Telecomunicaciones','https://www.itu.int/en/ITU-D/Statistics/pages/facts/default.aspx'],['Breve historia de la web. CERN (en inglés)','https://home.cern/science/computing/the-birth-of-the-web/short-history-web/'],['Reglamento General de Protección de Datos. BOE','https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807'],['Castells, M. (2009). Comunicación y poder. Alianza']]})
 
 ampliar('20.09',{minutos:40,revisada:'2026-12-30',
 pregunta:'¿Por qué un mismo virus tuvo efectos tan distintos según el lugar?',
