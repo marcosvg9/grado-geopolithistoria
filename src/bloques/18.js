@@ -100,7 +100,7 @@ test:[
 ['¿Qué criterio usó el intercambio de Lausana?',['La religión','La lengua','La edad'],0,'Hubo ortodoxos que solo hablaban turco.'],
 ['¿Qué prometía la Declaración Balfour?',['Un reino árabe','Apoyo a un hogar nacional judío','La independencia kurda'],1,'Añadía el respeto a los demás habitantes.'],
 ['¿Por qué son valiosos los informes alemanes de 1915?',['Eran enemigos de los otomanos','No vieron nada','Eran aliados y aun así denunciaron las matanzas'],2,'No tenían interés en inventarlas.']],
-fuentes:[['Genocidio armenio. Wikipedia','https://es.wikipedia.org/wiki/Genocidio_armenio'],['El genocidio armenio. Museo del Holocausto de Estados Unidos','https://encyclopedia.ushmm.org/content/es/article/the-armenian-genocide-1915-16-overview'],['Akçam, T. (2006). A Shameful Act'],['Fromkin, D. (1989). A Peace to End All Peace'],['Gerwarth, R. (2016). Los vencidos']]})
+fuentes:[['Genocidio armenio. Wikipedia','https://es.wikipedia.org/wiki/Genocidio_armenio'],['El genocidio armenio. Museo del Holocausto de Estados Unidos','https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview'],['Akçam, T. (2006). A Shameful Act'],['Fromkin, D. (1989). A Peace to End All Peace'],['Gerwarth, R. (2016). Los vencidos']]})
 
 ampliar('18.04',{minutos:55,
 pregunta:'¿Cómo pasó Rusia de derribar al zar a vivir bajo Stalin?',
