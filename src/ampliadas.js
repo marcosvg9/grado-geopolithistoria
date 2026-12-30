@@ -9,6 +9,7 @@ function faTexto(s){
   const codigos=[]
   return faEscapar(String(s).replace(/`([^`]+)`/g,(_,c)=>'\u0001'+(codigos.push(c)-1)+'\u0002'))
     .replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')
+    .replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\*)/g,'$1<em>$2</em>')
     .replace(/\^\{([^}]+)\}/g,'<sup>$1</sup>').replace(/_\{([^}]+)\}/g,'<sub>$1</sub>')
     .replace(/\[\[(\d\d\.\d\d)\]\]/g,(_,id)=>faEnlace(id))
     .replace(/\u0001(\d+)\u0002/g,(_,i)=>'<code>'+faEscapar(codigos[i])+'</code>')
