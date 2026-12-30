@@ -69,13 +69,24 @@ function crearMapa(host,{proy=proyMundo,caja=[-180,-58,180,84],titulo,razon=.52,
     marco.style.touchAction=v.w<total.w*.98?'none':'pan-y'
     const e=v.w/ancho()
     for(const p of puntos)p.el.setAttribute('transform',`translate(${p.x} ${p.y}) scale(${e})`)
-    // Un nombre se ve si cabe en su territorio y no pisa a otro mayor.
-    const puestos=[]
+    // Primero se colocan los nombres de los puntos y después los de los territorios. Ninguno pisa a otro ni se sale del mapa.
+    const puestos=puntos.filter(p=>p.rotulo).map(p=>({x:p.x,y:p.y,w:12*e,h:12*e})),alto=13*e
+    const libre=(x,y,w)=>x-w/2>=v.x&&x+w/2<=v.x+v.w&&y-alto/2>=v.y&&y+alto/2<=v.y+h&&!puestos.some(q=>Math.abs(q.x-x)<(q.w+w)/2&&Math.abs(q.y-y)<(q.h+alto)/2)
+    const largo=t=>(t.length*6.5+4)*e
+    for(const p of puntos){
+      if(!p.rotulo)continue
+      const w=largo(p.rotulo),lado=9*e+w/2,sitios=[[lado,0],[-lado,0],[0,-15*e],[0,15*e],[lado,-10*e],[lado,10*e],[-lado,-10*e],[-lado,10*e]]
+      if(p.izq)[sitios[0],sitios[1]]=[sitios[1],sitios[0]]
+      const s=sitios.find(([dx,dy])=>libre(p.x+dx,p.y+dy,w))
+      p.nombre.style.display=s?'':'none'
+      if(s){p.nombre.setAttribute('x',s[0]/e);p.nombre.setAttribute('y',s[1]/e+4);puestos.push({x:p.x+s[0],y:p.y+s[1],w,h:alto})}
+    }
+    // Un nombre se ve si cabe en su territorio. Los destacados pueden apartarse un poco de su centro.
     for(const r of rotulos){
-      const w=r.t.length*6.3*e,alto=13*e,c=r.caja,cabe=r.siempre||(c.x1-c.x0)*1.1>w&&(c.y1-c.y0)>alto*.8
-      const libre=cabe&&!puestos.some(q=>Math.abs(q.x-c.x)<(q.w+w)/2&&Math.abs(q.y-c.y)<alto)
-      r.el.style.display=libre?'':'none'
-      if(libre){r.el.setAttribute('transform',`translate(${c.x} ${c.y}) scale(${e})`);puestos.push({x:c.x,y:c.y,w})}
+      const w=largo(r.t),c=r.caja,cabe=r.siempre||(c.x1-c.x0)*1.1>w&&(c.y1-c.y0)>alto*.8
+      const y=cabe?(r.siempre?[0,-16,16,-30,30,-44,44]:[0]).map(d=>c.y+d*e).find(y=>libre(c.x,y,w)):undefined
+      r.el.style.display=y===undefined?'none':''
+      if(y!==undefined){r.el.setAttribute('transform',`translate(${c.x} ${y}) scale(${e})`);puestos.push({x:c.x,y,w,h:alto})}
     }
   }
   function zoom(f,cx=v.x+v.w/2,cy=v.y+v.w*razon/2){
@@ -143,10 +154,11 @@ function crearMapa(host,{proy=proyMundo,caja=[-180,-58,180,84],titulo,razon=.52,
       for(const p of lista){
         const [x,y]=proy(p.lon,p.lat),el=maSvg('g',{class:'punto '+(p.clase||'')})
         el.append(maSvg('circle',{r:p.r||6}))
-        if(p.rotulo){const t=maSvg('text',p.izq?{x:-10,y:4,'text-anchor':'end'}:{x:10,y:4});t.textContent=p.rotulo;el.append(t)}
-        if(p.texto)el.append(Object.assign(maSvg('title'),{textContent:p.texto}))
+        let nombre
+        if(p.rotulo){nombre=maSvg('text',{y:4,'text-anchor':'middle'});nombre.textContent=p.rotulo;el.append(nombre,Object.assign(maSvg('title'),{textContent:p.rotulo}))}
+        else if(p.texto)el.append(Object.assign(maSvg('title'),{textContent:p.texto}))
         if(p.i!==undefined){el.dataset.i=p.i;if(p.boton){el.setAttribute('tabindex',0);el.setAttribute('role','button');el.setAttribute('aria-label',p.texto);el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();alPulsar?.(el)}}}}
-        g.append(el);puntos.push({x,y,el});p.el=el
+        g.append(el);puntos.push({x,y,el,nombre,rotulo:p.rotulo,izq:p.izq});p.el=el
       }
       poner()
     },
