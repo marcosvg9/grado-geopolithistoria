@@ -4,10 +4,11 @@ Web de estudio a escala mundial, europea y española. El plan completo está en 
 
 ## Qué hay en esta fase
 
-- 30 fichas completas: bloque 01 (método y fuentes), bloque 20 (el mundo desde 1991) y bloque 30 (España desde 1939). El resto del índice aparece como «En preparación».
+- 40 fichas completas: bloques 01 (método y fuentes), 20 (el mundo desde 1991), 30 (España desde 1939) y 33 (elecciones, partidos y opinión). El resto del índice aparece como «En preparación».
 - Atlas histórico con 18 fechas, del 3000 a. C. a 2026, y las zonas en disputa.
 - Cronología a tres bandas: mundo, Europa y España.
 - Mapas mudos de países, capitales, provincias, comunidades, ríos y relieve.
+- Calculadora electoral con los votos reales de las generales de 2026 en las 52 circunscripciones, cuatro fórmulas de reparto y suma de mayorías.
 - Buscador, tests, repaso espaciado y copia de seguridad del progreso.
 
 ## Uso local

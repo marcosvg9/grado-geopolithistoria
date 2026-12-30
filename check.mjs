@@ -5,7 +5,7 @@ const html=readFileSync('index.html','utf8')
 const script=html.split('<script>')[1].split('</script>')[0]
 new Script(script)
 const nombres='buscar,indiceBusqueda,blocks,routes,secciones,datosSecciones,ampliadas,resumen,hechos,capas,mapaAnios,mapaDe,reSiguiente,crearCopia,leerCopia,aplicarCopia,faAcierta,proyMundo,maTrazar'
-const {buscar,indiceBusqueda,blocks,routes,secciones,ampliadas,resumen,hechos,capas,mapaAnios,mapaDe,reSiguiente,crearCopia,leerCopia,aplicarCopia,faAcierta,proyMundo,maTrazar}=new Function(
+const {buscar,indiceBusqueda,blocks,routes,secciones,datosSecciones,ampliadas,resumen,hechos,capas,mapaAnios,mapaDe,reSiguiente,crearCopia,leerCopia,aplicarCopia,faAcierta,proyMundo,maTrazar}=new Function(
   script.slice(0,script.indexOf('const $=s=>document.querySelector(s)'))+`\nreturn {${nombres}}`)()
 const ids=new Set(blocks.flatMap(b=>b.topics.map(t=>t.id)))
 assert.equal(ids.size,420)
@@ -60,7 +60,7 @@ publicadas.forEach(id=>seguir(id,[]))
 for(const name of readdirSync('src/secciones',{withFileTypes:true}).filter(d=>d.isDirectory()).map(d=>d.name)){
   assert(secciones[name]?.pintar,'La sección '+name+' no se ha registrado')
   const file=new URL('src/secciones/'+name+'/comprobar.mjs',import.meta.url)
-  if(existsSync(file))await (await import(file)).default({hechos,capas,mapaAnios,ids,assert})
+  if(existsSync(file))await (await import(file)).default({hechos,capas,mapaAnios,ids,secciones,datosSecciones,assert})
   console.log('Sección',name,'verificada.')
 }
 // Mapas: elige siempre el anterior más cercano y la proyección conserva las superficies.
