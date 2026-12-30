@@ -27,12 +27,12 @@ resumen:['La población se concentra en pocas zonas, sobre todo en Asia.','La de
 vocabulario:[['Densidad de población','Habitantes por kilómetro cuadrado.'],['Densidad fisiológica','Habitantes por superficie cultivable.'],['Ecúmene','Parte de la Tierra habitada de forma permanente.'],['Malthusianismo','Idea de que la población crece más deprisa que los recursos.'],['Foco de población','Zona con una gran concentración de habitantes.']],
 test:[
 ['¿Qué país es hoy el más poblado?',['China','India','Estados Unidos'],1,'Superó a China en 2023.'],
-['¿Por qué engaña la densidad media de Egipto?',['Casi todos viven junto al Nilo','No hay censo','Es muy pequeña'],0,'El resto es desierto.'],
-['¿Qué defendió Ester Boserup?',['Que habría hambre segura','Que hay que prohibir ciudades','Que la presión empuja a innovar'],2,'Es la idea contraria a Malthus.'],
+['¿Por qué engaña la densidad media de Egipto?',['Casi todos viven junto al Nilo','No hay censo','Es un país de pequeña superficie'],0,'El resto es desierto.'],
+['¿Qué defendió Ester Boserup?',['Que el hambre era inevitable','Que hay que prohibir ciudades','Que la presión empuja a innovar'],2,'Es la idea contraria a Malthus.'],
 ['¿Cuándo prevé la ONU el máximo?',['En la década de 2080','En 2030','Nunca'],0,'Alrededor de 10 300 millones.'],
-['¿Qué muestra Dubái?',['Que el clima no existe','Que la técnica y el dinero amplían lo posible','Que el desierto es fértil'],1,'A cambio de mucha energía.'],
+['¿Qué muestra Dubái?',['Que el clima no existe','Que la técnica y el dinero amplían lo posible','Que cualquier desierto es fértil si se quiere'],1,'A cambio de mucha energía.'],
 ['¿Qué divide la densidad fisiológica?',['Superficie total','Número de casas','Superficie cultivable'],2,'Mide la presión sobre la tierra útil.']],
-fuentes:[['Perspectivas de la población mundial 2024: mensajes clave. ONU','https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf'],['Population growth. Our World in Data','https://ourworldindata.org/population-growth'],['Boserup, E. (1965). The Conditions of Agricultural Growth'],['Livi Bacci, M. (2012). Historia mínima de la población mundial']]})
+fuentes:[['Perspectivas de la población mundial 2024: mensajes clave. ONU','https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/'],['Population growth. Our World in Data','https://ourworldindata.org/population-growth'],['Boserup, E. (1965). The Conditions of Agricultural Growth'],['Livi Bacci, M. (2012). Historia mínima de la población mundial']]})
 
 ampliar('05.02',{minutos:45,revisada:'2026-12-30',
 pregunta:'¿Puede crecer un país en el que mueren más personas de las que nacen?',
@@ -66,10 +66,10 @@ test:[
 ['España tiene más muertes que nacimientos y…',['pierde población cada año','crece por la inmigración','no tiene datos'],1,'El saldo migratorio compensa.'],
 ['¿Por qué un país rico puede tener más mortalidad que uno pobre?',['Porque es más viejo','Porque hay más hospitales','Porque se cuenta peor'],0,'Depende de las edades.'],
 ['¿Qué mide 2,1?',['La inflación','La mortalidad infantil','El nivel de reemplazo'],2,'Mantiene la población a largo plazo.'],
-['¿Qué pasó en Rumanía tras 1966?',['Murieron miles de mujeres por abortos clandestinos','Se legalizó todo','Nada'],0,'El efecto en nacimientos fue pasajero.'],
+['¿Qué pasó en Rumanía tras 1966?',['Murieron miles de mujeres por abortos clandestinos','La natalidad subió y siguió alta para siempre','Nada'],0,'El efecto en nacimientos fue pasajero.'],
 ['Con un crecimiento del 1 %, ¿cuánto tarda en duplicarse una población?',['10 años','Unos 70 años','200 años'],1,'70 entre 1.'],
 ['¿Qué suele reducir la fecundidad?',['Más mortalidad infantil','Menos ciudades','Más educación de las mujeres'],2,'Amplía sus opciones.']],
-fuentes:[['Movimiento natural de la población 2025. INE','https://ine.es/dyngs/Prensa/MNP2025.htm'],['Perspectivas de la población mundial 2024. ONU','https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf'],['Fertility rate. Our World in Data','https://ourworldindata.org/fertility-rate'],['Livi Bacci, M. (2012). Historia mínima de la población mundial']]})
+fuentes:[['Movimiento natural de la población 2025. INE','https://ine.es/dyngs/Prensa/MNP2025.htm'],['Perspectivas de la población mundial 2024. ONU','https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/'],['Fertility rate. Our World in Data','https://ourworldindata.org/fertility-rate'],['Livi Bacci, M. (2012). Historia mínima de la población mundial']]})
 
 ampliar('05.03',{minutos:40,
 pregunta:'¿Por qué la población creció tanto justo cuando empezaba a haber menos hijos?',
@@ -99,11 +99,11 @@ abierta:{p:'¿Es la transición demográfica una ley de la historia?',rubrica:['
 resumen:['Primero bajan las muertes y después los nacimientos.','En medio la población crece mucho.','La velocidad ha cambiado de unos países a otros.','El modelo no fija fechas, causas ni final.'],
 vocabulario:[['Transición demográfica','Paso de natalidad y mortalidad altas a bajas.'],['Dividendo demográfico','Ventaja temporal de tener muchos adultos en edad de trabajar.'],['Mortalidad catastrófica','Muertes masivas por hambre, guerra o epidemia.'],['Segunda transición','Cambios en pareja y familia con fecundidad por debajo del reemplazo.'],['Modelo','Representación simplificada que ayuda a comparar casos.']],
 test:[
-['¿Cuándo crece más la población?',['Cuando baja la mortalidad y sigue alta la natalidad','En la fase 1','En la fase 5'],0,'Es la fase 2.'],
+['¿Cuándo crece más la población?',['Cuando baja la mortalidad y sigue alta la natalidad','En la fase 1','Cuando hay pocos nacimientos y muchas personas mayores'],0,'Es la fase 2.'],
 ['¿Quién redujo antes la natalidad?',['Suecia','Francia','Japón'],1,'A finales del siglo XVIII.'],
-['¿Por qué fue mayor el crecimiento en Asia y África?',['Por el clima','Porque no hubo cambios','Porque la mortalidad cayó muy deprisa'],2,'La medicina llegó de golpe.'],
-['¿Qué es el dividendo demográfico?',['Muchos adultos trabajando y pocos dependientes','Una paga por hijo','Un impuesto'],0,'Dura unas décadas.'],
-['¿Qué tuvo de especial Irán?',['No bajó la natalidad','La bajó muy rápido con programas públicos','Prohibió la escuela'],1,'De más de 6 hijos a unos 2.'],
+['¿Por qué fue mayor el crecimiento en Asia y África?',['Por el clima','Porque la natalidad subió al doble','Porque la mortalidad cayó muy deprisa'],2,'La medicina llegó de golpe.'],
+['¿Qué es el dividendo demográfico?',['Muchos adultos trabajando y pocos dependientes','Una paga que da el Estado por cada hijo nacido','Un impuesto'],0,'Dura unas décadas.'],
+['¿Qué tuvo de especial Irán?',['La redujo tan despacio como Suecia','La bajó muy rápido con programas públicos','Prohibió la escuela'],1,'De más de 6 hijos a unos 2.'],
 ['¿Qué deja casi fuera el modelo?',['Las muertes','Los nacimientos','Las migraciones'],2,'Es una de sus críticas.']],
 fuentes:[['Demographic transition. Our World in Data','https://ourworldindata.org/demographic-transition'],['Transición demográfica. Wikipedia','https://es.wikipedia.org/wiki/Transici%C3%B3n_demogr%C3%A1fica'],['Dyson, T. (2010). Population and Development'],['Reher, D. (2004). The demographic transition revisited as a global process']]})
 
@@ -136,8 +136,8 @@ resumen:['La pirámide ordena por edad y sexo.','Hay formas expansivas, estables
 vocabulario:[['Cohorte','Personas nacidas en el mismo periodo.'],['Baby boom','Años con muchos nacimientos.'],['Tasa de dependencia','Relación entre niños y mayores y población en edad de trabajar.'],['Edad mediana','Edad que divide a la población en dos mitades iguales.'],['Proyección','Cálculo de lo que ocurriría con unas condiciones dadas.']],
 test:[
 ['¿Qué indica una base muy ancha?',['Muchos nacimientos','Mucha emigración','Pocos niños'],0,'Es una forma expansiva.'],
-['¿Por qué hay tantos hombres adultos en Catar?',['Nacen más niños','Son trabajadores inmigrantes','Las mujeres no se cuentan'],1,'Llegan por el empleo.'],
-['¿Qué es un eco demográfico?',['Un error del censo','El ruido de una ciudad','Una muesca que se repite en la generación siguiente'],2,'Faltan los hijos de quienes faltaron.'],
+['¿Por qué hay tantos hombres adultos en Catar?',['Nacen muchos más niños que niñas','Son trabajadores inmigrantes','Las mujeres no se cuentan'],1,'Llegan por el empleo.'],
+['¿Qué es un eco demográfico?',['Un error que se repite cada vez que se hace un censo','El ruido de una ciudad','Una muesca que se repite en la generación siguiente'],2,'Faltan los hijos de quienes faltaron.'],
 ['Una persona de 60 años en 2025 nació en…',['1965','1945','1985'],0,'Se resta la edad al año.'],
 ['¿Qué unidad permite comparar países de distinto tamaño?',['Miles de personas','Porcentajes','Metros'],1,'Eliminan el efecto del tamaño.'],
 ['¿Qué no muestra una pirámide?',['El sexo','La edad','La riqueza'],2,'Hay que buscar otros datos.']],
@@ -172,12 +172,12 @@ resumen:['Envejecemos por vivir más y tener menos hijos.','Las cuentas dependen
 vocabulario:[['Envejecimiento','Aumento de la parte de personas mayores en una población.'],['Sistema de reparto','Los trabajadores actuales pagan las pensiones actuales.'],['Capitalización','Cada persona ahorra e invierte para su pensión.'],['Dependencia','Necesidad de ayuda para las tareas diarias.'],['Relevo generacional','Sustitución de quienes se jubilan por personas más jóvenes.']],
 test:[
 ['¿Qué causa el envejecimiento por abajo?',['Más longevidad','Menos nacimientos','Más hospitales'],1,'La base se estrecha.'],
-['¿Quién paga hoy las pensiones en un sistema de reparto?',['Los trabajadores actuales','Los bancos extranjeros','Nadie'],0,'Es un pacto entre generaciones.'],
-['¿Por qué subir la edad igual para todos puede ser injusto?',['Porque nadie trabaja','Porque es ilegal','Hay trabajos duros y vidas más cortas'],2,'La esperanza de vida cambia con la renta y el oficio.'],
+['¿Quién paga hoy las pensiones en un sistema de reparto?',['Los trabajadores actuales','Los ahorros de cada jubilado','Nadie'],0,'Es un pacto entre generaciones.'],
+['¿Por qué subir la edad igual para todos puede ser injusto?',['Porque nadie trabaja','Porque la ley lo prohíbe en toda Europa','Hay trabajos duros y vidas más cortas'],2,'La esperanza de vida cambia con la renta y el oficio.'],
 ['¿Cuánto tarda en ayudar un aumento de la natalidad?',['Unos veinte años','Un año','Un mes'],0,'Los niños deben crecer.'],
 ['¿Quién hace la mayor parte del cuidado no pagado?',['Los hombres jóvenes','Las mujeres','Los robots'],1,'Es una desigualdad general.'],
 ['¿Qué región envejece más deprisa?',['África central','América del Norte','El Este de Asia'],2,'Corea tardó menos de veinte años en doblar su parte de mayores.']],
-fuentes:[['Perspectivas de la población mundial 2024. ONU','https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf'],['Envejecimiento y salud. OMS','https://www.who.int/es/news-room/fact-sheets/detail/ageing-and-health'],['Pensions at a Glance. OCDE','https://www.oecd.org/en/publications/oecd-pensions-at-a-glance_19991363.html'],['Durán, M. Á. (2018). La riqueza invisible del cuidado']]})
+fuentes:[['Perspectivas de la población mundial 2024. ONU','https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/'],['Envejecimiento y salud. OMS','https://www.who.int/es/news-room/fact-sheets/detail/ageing-and-health'],['Pensions at a Glance. OCDE','https://www.oecd.org/en/publications/oecd-pensions-at-a-glance_19991363.html'],['Durán, M. Á. (2018). La riqueza invisible del cuidado']]})
 
 ampliar('05.06',{minutos:45,revisada:'2026-12-30',
 pregunta:'¿Por qué no emigran los más pobres del mundo?',
@@ -211,8 +211,8 @@ test:[
 ['¿Qué pasa al principio del desarrollo de un país muy pobre?',['Sube la emigración','Desaparece la emigración','Vuelven todos'],0,'Más gente puede pagarla.'],
 ['¿Por qué se elige un barrio concreto?',['Por el clima','Por azar','Por las redes'],2,'Allí hay conocidos.'],
 ['¿Quién recibe más remesas?',['India','Suiza','Rusia'],0,'Más de 129 000 millones de dólares en 2024.'],
-['¿Qué explica la economía familiar?',['El gusto por viajar','Que el hogar reparte riesgos','La ley de extranjería'],1,'Uno se va y otros se quedan.'],
-['¿Qué hallan la mayoría de los estudios sobre salarios?',['Una caída enorme','Que no hay datos','Un efecto medio pequeño'],2,'Puede haber grupos que ganen o pierdan más.']],
+['¿Qué explica la economía familiar?',['El gusto por viajar','Que el hogar reparte riesgos','Que emigra siempre toda la familia'],1,'Uno se va y otros se quedan.'],
+['¿Qué hallan la mayoría de los estudios sobre salarios?',['Una caída enorme para todos','Que no hay datos','Un efecto medio pequeño'],2,'Puede haber grupos que ganen o pierdan más.']],
 fuentes:[['Estadísticas clave de la migración mundial. Migration Policy Institute','https://www.migrationpolicy.org/article/top-statistics-global-migration-migrants'],['Balance de la regularización extraordinaria. La Moncloa','https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/020726-balance-regularizacion-extraordinaria.aspx'],['Estadística continua de población, octubre de 2026. INE','https://www.ine.es/dyngs/Prensa/ECP3T26.htm'],['De Haas, H. (2024). Los mitos de la inmigración']]})
 
 ampliar('05.07',{minutos:45,revisada:'2026-12-30',
@@ -243,11 +243,11 @@ abierta:{p:'¿Es justo tratar distinto a refugiados según de dónde vengan?',ru
 resumen:['El refugio se basa en el temor a la persecución.','No se puede devolver a nadie al peligro.','La mayoría se queda cerca de su país.','Las respuestas cambian según la política.'],
 vocabulario:[['Refugiado','Persona fuera de su país con temor fundado de persecución.'],['No devolución','Prohibición de enviar a alguien a un lugar donde corre peligro.'],['Desplazado interno','Quien huye sin cruzar una frontera internacional.'],['Protección temporal','Permiso rápido para un grupo que huye en masa.'],['Apátrida','Persona sin nacionalidad reconocida.']],
 test:[
-['¿Qué diferencia a un desplazado interno?',['No ha salido de su país','Tiene pasaporte','Viaja por mar'],0,'Sigue bajo la autoridad de su Estado.'],
-['¿Dónde vive la mayoría de los refugiados?',['En América del Norte','En países de renta baja y media','En la Unión Europea'],1,'Es un 68 %.'],
+['¿Qué diferencia a un desplazado interno?',['No ha salido de su país','Ha pedido asilo en otro país','Viaja por mar'],0,'Sigue bajo la autoridad de su Estado.'],
+['¿Dónde vive la mayoría de los refugiados?',['En América del Norte','En países de renta baja y media','En los países de la Unión Europea'],1,'Es un 68 %.'],
 ['¿Qué prohíbe la no devolución?',['Pedir documentos','Trabajar','Enviar a alguien al peligro'],2,'Es la regla central.'],
 ['¿Qué usó la Unión con Ucrania?',['La protección temporal','El pasaporte Nansen','Un visado de turista'],0,'Dio residencia y trabajo pronto.'],
-['¿Obliga la Convención a dar asilo a todos?',['Sí, siempre','No, obliga a estudiar cada caso','No obliga a nada'],1,'Examina la situación individual.'],
+['¿Obliga la Convención a dar asilo a todos?',['Sí, a todo el que lo pida sin excepción','No, obliga a estudiar cada caso','No obliga a nada'],1,'Examina la situación individual.'],
 ['¿Qué amplió la Declaración de Cartagena?',['El turismo','Las fronteras','Los motivos de protección'],2,'Incluye la violencia generalizada.']],
 fuentes:[['Tendencias globales. Acnur','https://www.unhcr.org/globaltrends.html'],['Nota de prensa de Tendencias globales, junio de 2026. Acnur','https://www.unhcr.org/sites/default/files/2026-06/gt-pr-2026-embargoed.pdf'],['Convención sobre el Estatuto de los Refugiados. ONU','https://www.ohchr.org/es/instruments-mechanisms/instruments/convention-relating-status-refugees'],['Llegadas y muertes en las rutas a Europa en 2026. OIM','https://unric.org/en/new-iom-data-migrant-arrivals-to-europe-fall-39-in-2026-while-deaths-continue-to-rise/']]})
 
@@ -280,8 +280,8 @@ resumen:['Los corredores unen lugares con vínculos previos.','Muchos no van hac
 vocabulario:[['Corredor migratorio','Flujo repetido entre dos lugares o países.'],['Externalización','Trasladar el control migratorio a otros países.'],['Kafala','Sistema que ata el permiso de residencia a un empleador.'],['Trata','Explotación de una persona mediante engaño, fuerza o abuso.'],['Efecto globo','Desvío de una ruta cuando se cierra otra.']],
 test:[
 ['¿Qué país tiene más inmigrantes en total?',['Estados Unidos','Catar','Italia'],0,'Más de 52 millones.'],
-['¿Qué es el efecto globo?',['Un tipo de viaje aéreo','El desvío de una ruta al cerrar otra','La subida de precios'],1,'La presión sale por otro lado.'],
-['¿Qué distingue la trata?',['Cruzar una frontera','Pagar un billete','Explotar a una persona'],2,'Puede ocurrir sin cruzar fronteras.'],
+['¿Qué es el efecto globo?',['El aumento de los viajes en avión','El desvío de una ruta al cerrar otra','La subida de precios'],1,'La presión sale por otro lado.'],
+['¿Qué distingue la trata?',['Cruzar una frontera sin visado','Pagar un billete','Explotar a una persona'],2,'Puede ocurrir sin cruzar fronteras.'],
 ['¿Cómo llega la mayoría a España?',['En avión','En patera','A pie'],0,'Muchos vienen de América Latina.'],
 ['¿Qué ocurrió en las rutas a Europa en 2026?',['Subieron llegadas y bajaron muertes','Bajaron llegadas y subieron muertes','No hubo cambios'],1,'Datos de la OIM hasta mediados de septiembre.'],
 ['¿Qué ata la kafala?',['El idioma al empleo','La escuela al barrio','La residencia al empleador'],2,'Reduce la libertad del trabajador.']],
@@ -316,9 +316,9 @@ vocabulario:[['Familia lingüística','Grupo de lenguas con un origen común.'],
 test:[
 ['¿Qué país tiene más musulmanes?',['Arabia Saudí','Indonesia','Egipto'],1,'Y no es un país árabe.'],
 ['¿Con qué lengua viva está emparentado el vasco?',['Con ninguna conocida','Con el catalán','Con el húngaro'],0,'Es una lengua aislada.'],
-['¿Qué quería decir Anderson con «imaginada»?',['Que es mentira','Que es un sueño','Que sus miembros no pueden conocerse todos'],2,'Se sienten parte de un mismo grupo.'],
+['¿Qué quería decir Anderson con «imaginada»?',['Que las naciones son una mentira sin efectos','Que es un sueño','Que sus miembros no pueden conocerse todos'],2,'Se sienten parte de un mismo grupo.'],
 ['¿Qué esconde un mapa de un solo color?',['Las minorías y mezclas','Las montañas','La capital'],0,'Solo enseña la mayoría.'],
-['¿Qué modelo aplica Bélgica?',['Una sola lengua','Lenguas por territorios','Ninguna lengua oficial'],1,'Con Bruselas bilingüe.'],
+['¿Qué modelo aplica Bélgica?',['Una sola lengua','Lenguas por territorios','Ninguna lengua es oficial allí'],1,'Con Bruselas bilingüe.'],
 ['¿Cómo suele perderse una lengua?',['En un día','Por un terremoto','En unas tres generaciones'],2,'Se deja de transmitir a los hijos.']],
 fuentes:[['Ethnologue: lenguas del mundo','https://www.ethnologue.com/'],['How the global religious landscape changed. Pew Research Center','https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/'],['Anderson, B. (1983). Comunidades imaginadas'],['Sen, A. (2007). Identidad y violencia']]})
 
@@ -351,10 +351,10 @@ abierta:{p:'Elige tres indicadores para comparar dos ciudades y justifica cada u
 resumen:['La renta media no cuenta el reparto.','El IDH une salud, educación e ingreso.','Pobreza y desigualdad son cosas distintas.','Hay varias explicaciones del desarrollo y ninguna basta.'],
 vocabulario:[['IDH','Índice que combina salud, educación e ingresos.'],['Índice de Gini','Medida de desigualdad de 0 a 1.'],['Paridad de poder adquisitivo','Ajuste para comparar lo que se compra con el dinero en cada país.'],['Pobreza extrema','Vivir con menos de 3 dólares al día, según el Banco Mundial.'],['Mediana','Valor que deja a la mitad por encima y a la otra mitad por debajo.']],
 test:[
-['¿Qué combina el IDH?',['Ejército y renta','Salud, educación e ingresos','Solo la renta'],1,'Es un resumen de tres dimensiones.'],
+['¿Qué combina el IDH?',['Ejército, comercio e ingresos','Salud, educación e ingresos','Solo la renta'],1,'Es un resumen de tres dimensiones.'],
 ['¿Qué indica un Gini más alto?',['Más desigualdad','Más riqueza','Más población'],0,'0 sería igualdad total.'],
-['¿Por qué Catar tiene peor puesto que Islandia con más ingreso?',['Por el clima','Por su bandera','Por salud y, sobre todo, años de estudio'],2,'La renta es solo una parte.'],
-['¿Qué defendieron Acemoglu, Johnson y Robinson?',['El peso de las instituciones','Que decide el clima','Que decide la suerte'],0,'Recibieron el Nobel en 2024.'],
+['¿Por qué Catar tiene peor puesto que Islandia con más ingreso?',['Porque sus habitantes viven muchos menos años','Por su bandera','Por salud y, sobre todo, años de estudio'],2,'La renta es solo una parte.'],
+['¿Qué defendieron Acemoglu, Johnson y Robinson?',['El peso de las instituciones','El peso del clima y de la suerte','Que decide la suerte'],0,'Recibieron el Nobel en 2024.'],
 ['¿Qué parte de la riqueza tiene la mitad más pobre del mundo?',['El 25 %','El 2 %','El 50 %'],1,'Según el Informe sobre la Desigualdad Global 2026.'],
-['¿Qué crítica se hace a «Sur Global»?',['Que es una marca','Que no existe el sur','Que junta países muy distintos'],2,'Conviene decir qué se compara.']],
+['¿Qué crítica se hace a «Sur Global»?',['Que es una marca','Que solo incluye a países de África','Que junta países muy distintos'],2,'Conviene decir qué se compara.']],
 fuentes:[['Informe sobre Desarrollo Humano 2026: tabla del IDH. PNUD','https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf'],['World Inequality Report 2026','https://wir2026.wid.world/'],['Poverty. Our World in Data','https://ourworldindata.org/poverty'],['Sen, A. (2000). Desarrollo y libertad'],['Milanovic, B. (2018). Desigualdad mundial']]})

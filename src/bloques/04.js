@@ -27,10 +27,10 @@ resumen:['El calor desigual mueve el aire.','Borrasca es aire que sube; anticicl
 vocabulario:[['Isobara','Línea que une puntos con igual presión.'],['Anticiclón','Zona de alta presión, con aire que baja.'],['Borrasca','Zona de baja presión, con aire que sube.'],['Alisios','Vientos del este que soplan hacia el ecuador.'],['DANA','Bolsa de aire frío en altura separada del chorro.']],
 test:[
 ['¿Qué hace el aire en una borrasca?',['Sube','Baja','No se mueve'],0,'Al subir se enfría y forma nubes.'],
-['¿Dónde baja el aire de la célula de Hadley?',['En el ecuador','Cerca de los 30 grados','En los polos'],1,'Allí están muchos desiertos.'],
+['¿Dónde baja el aire de la célula de Hadley?',['En el ecuador','Cerca de los 30 grados','Justo encima de los polos'],1,'Allí están muchos desiertos.'],
 ['¿Qué indican isobaras muy juntas?',['Calma','Nieve segura','Viento fuerte'],2,'La presión cambia deprisa.'],
 ['¿Qué gas es el más abundante?',['Nitrógeno','Oxígeno','Dióxido de carbono'],0,'Es el 78 %.'],
-['¿Por qué el verano español es seco?',['No hay mar','Se acerca el anticiclón de las Azores','Desaparece el chorro'],1,'Desvía las borrascas.'],
+['¿Por qué el verano español es seco?',['No hay mar','Se acerca el anticiclón de las Azores','Se seca el mar Mediterráneo cada año'],1,'Desvía las borrascas.'],
 ['¿Con qué viento volvió Colón a Europa?',['Con los alisios','Sin viento','Con los del oeste'],2,'Subió de latitud para encontrarlos.']],
 fuentes:[['AEMET: conocer más','https://www.aemet.es/es/conocermas'],['Circulación atmosférica. Wikipedia','https://es.wikipedia.org/wiki/Circulaci%C3%B3n_atmosf%C3%A9rica'],['Global Atmosphere. JetStream, NOAA','https://www.noaa.gov/jetstream/global'],['Barry, R. y Chorley, R. (1999). Atmósfera, tiempo y clima']]})
 
@@ -65,10 +65,10 @@ vocabulario:[['Amplitud térmica','Diferencia entre el mes más cálido y el má
 test:[
 ['¿Qué es clima?',['La lluvia de ayer','La previsión de mañana','El resumen de décadas'],2,'Se usan treinta años o más.'],
 ['¿Qué es un factor del clima?',['La altitud','La lluvia','La humedad'],0,'Explica los valores que medimos.'],
-['¿Por qué hay estaciones?',['Por la distancia al Sol','Por la inclinación del eje','Por las nubes'],1,'En enero estamos más cerca del Sol.'],
+['¿Por qué hay estaciones?',['Por el cambio de distancia al Sol','Por la inclinación del eje','Por las nubes'],1,'En enero estamos más cerca del Sol.'],
 ['¿A cuántos litros por metro cuadrado equivale 1 mm de lluvia?',['A 10','A 100','A 1'],2,'Son la misma medida.'],
 ['¿Qué lugar tendrá más contraste entre invierno y verano?',['Uno del interior del continente','Una isla atlántica','Un puerto ecuatorial'],0,'El mar no lo suaviza.'],
-['¿Qué crea la isla de calor?',['La altura','Asfalto y falta de vegetación','El viento del mar'],1,'La ciudad guarda y emite calor.']],
+['¿Qué crea la isla de calor?',['La altura','Asfalto y falta de vegetación','El viento húmedo que llega del mar'],1,'La ciudad guarda y emite calor.']],
 fuentes:[['Valores climatológicos normales. AEMET','https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos'],['Clima. Wikipedia','https://es.wikipedia.org/wiki/Clima'],['Wulf, A. (2016). La invención de la naturaleza. El nuevo mundo de Alexander von Humboldt'],['Barry, R. y Chorley, R. (1999). Atmósfera, tiempo y clima']]})
 
 ampliar('04.03',{minutos:45,
@@ -100,7 +100,7 @@ abierta:{p:'Describe el clima del lugar donde vives con las tres letras y con un
 resumen:['Köppen usa temperatura y lluvia de cada mes.','A, B, C, D y E son los cinco grupos.','Un mes es seco si la lluvia no llega al doble de la temperatura.','Las líneas del mapa son transiciones.'],
 vocabulario:[['Climograma','Gráfico con temperatura y precipitación mensuales.'],['Csa','Clima templado con verano seco y caluroso: mediterráneo.'],['Cfb','Clima templado, húmedo todo el año y con verano suave: oceánico.'],['Estepa','Clima seco, menos extremo que el desierto.'],['Mes seco','Aquel en el que la lluvia es menor que el doble de la temperatura.']],
 test:[
-['¿Qué datos usa Köppen?',['Viento y presión','Temperatura y lluvia','Altitud y suelo'],1,'Son los más disponibles.'],
+['¿Qué datos usa Köppen?',['Viento y presión','Temperatura y lluvia','Altitud y tipo de suelo'],1,'Son los más disponibles.'],
 ['¿Qué significa la s de Csa?',['Verano seco','Suelo salino','Siempre nublado'],0,'Es el rasgo mediterráneo.'],
 ['Un mes a 20 °C y con 30 mm es…',['húmedo','imposible de decir','seco'],2,'Harían falta 40 mm.'],
 ['Si enero es el mes más cálido, el lugar está…',['en el hemisferio sur','en Europa','en el Ártico'],0,'Allí es verano.'],
@@ -137,11 +137,11 @@ resumen:['El monzón es un cambio de viento entre estaciones.','El Niño calient
 vocabulario:[['Monzón','Viento estacional que cambia de dirección y trae una época de lluvias.'],['El Niño','Fase cálida del Pacífico ecuatorial central y oriental.'],['La Niña','Fase fría de la misma oscilación.'],['Oscilación del Sur','Cambio de presión entre el este y el oeste del Pacífico.'],['Teleconexión','Relación entre cambios del tiempo en lugares muy alejados.']],
 test:[
 ['¿Qué ocurre con los alisios en El Niño?',['Se debilitan','Se refuerzan','Cambian de hemisferio'],0,'El agua cálida se desplaza al este.'],
-['¿Cuándo llueve más en India?',['En enero','De junio a septiembre','Todo el año igual'],1,'Es el monzón de verano.'],
+['¿Cuándo llueve más en India?',['En enero','De junio a septiembre','Lo mismo todos los meses'],1,'Es el monzón de verano.'],
 ['¿Qué pesca sufre con El Niño?',['El salmón noruego','El atún del Índico','La anchoveta de Perú'],2,'Falta el agua fría con nutrientes.'],
-['¿Es El Niño lo mismo que el cambio climático?',['No, es una oscilación natural','Sí, son sinónimos','Solo en Europa'],0,'Se superpone al calentamiento.'],
+['¿Es El Niño lo mismo que el cambio climático?',['No, es una oscilación natural','Sí, son dos nombres para lo mismo','Solo en Europa'],0,'Se superpone al calentamiento.'],
 ['¿Cómo influye en España?',['Seca siempre','De forma débil y poco clara','Trae siempre nieve'],1,'No hay regla fiable.'],
-['¿Qué ventaja da preverlo?',['Evitarlo','Cambiar los alisios','Prepararse meses antes'],2,'Permite guardar grano y avisar.']],
+['¿Qué ventaja da preverlo?',['Evitarlo','Impedir que se forme con satélites','Prepararse meses antes'],2,'Permite guardar grano y avisar.']],
 fuentes:[['El estado del clima en 2026. Organización Meteorológica Mundial','https://public.wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts'],['El Niño y La Niña. NOAA','https://www.climate.gov/enso'],['El Niño (fenómeno). Wikipedia','https://es.wikipedia.org/wiki/El_Ni%C3%B1o_(fen%C3%B3meno)'],['Davis, M. (2006). Los holocaustos de la era victoriana tardía']]})
 
 ampliar('04.05',{minutos:45,
@@ -173,10 +173,10 @@ resumen:['El clima explica el reparto general de los biomas.','La diversidad aum
 vocabulario:[['Bioma','Gran comunidad de vida ligada a un clima.'],['Especie endémica','Especie que solo vive en un lugar.'],['Especie invasora','Especie traída de fuera que causa daño.'],['Corredor ecológico','Franja que conecta zonas naturales.'],['Servicio del ecosistema','Beneficio que las personas obtenemos de la naturaleza.']],
 test:[
 ['¿Qué bioma tiene hierba y árboles dispersos?',['La taiga','La sabana','La tundra'],1,'Tiene una estación seca.'],
-['¿Cuál es la primera causa de pérdida en tierra?',['El cambio de uso del suelo','Los plásticos','Los volcanes'],0,'Lo concluyó el IPBES en 2019.'],
-['¿Qué es una especie endémica?',['La que es peligrosa','La que emigra','La que solo vive en un lugar'],2,'Abundan en islas.'],
+['¿Cuál es la primera causa de pérdida en tierra?',['El cambio de uso del suelo','Los plásticos que llegan al mar','Los volcanes'],0,'Lo concluyó el IPBES en 2019.'],
+['¿Qué es una especie endémica?',['La que es peligrosa','La que emigra cada otoño al sur','La que solo vive en un lugar'],2,'Abundan en islas.'],
 ['¿Qué se acordó en 2022?',['Proteger el 30 % para 2030','Cerrar los zoos','Prohibir la pesca'],0,'Es el acuerdo de Kunming-Montreal.'],
-['¿Por qué daña dividir un bosque?',['Porque llueve más','Aumentan los bordes y se aíslan animales','No daña si queda la mitad'],1,'El tamaño y la conexión importan.'],
+['¿Por qué daña dividir un bosque?',['Porque llueve más','Aumentan los bordes y se aíslan animales','No daña mientras quede la mitad del bosque'],1,'El tamaño y la conexión importan.'],
 ['¿Qué animal español se ha recuperado?',['El uro','El mamut','El lince ibérico'],2,'Supera ya los dos mil ejemplares en la península.']],
 fuentes:[['Informe de evaluación mundial sobre la biodiversidad. IPBES','https://www.ipbes.net/global-assessment'],['Lista Roja de especies amenazadas. UICN','https://www.iucnredlist.org/'],['Bioma. Wikipedia','https://es.wikipedia.org/wiki/Bioma'],['Wilson, E. O. (1994). La diversidad de la vida']]})
 
@@ -209,12 +209,12 @@ abierta:{p:'Explica con tres pruebas independientes que el calentamiento actual 
 resumen:['Varias medidas independientes muestran el calentamiento.','Las huellas apuntan a los combustibles fósiles.','2024 fue el año más cálido registrado.','Se discute la magnitud, no la causa principal.'],
 vocabulario:[['Efecto invernadero','Retención de calor por algunos gases de la atmósfera.'],['ppm','Partes por millón.'],['IPCC','Panel de la ONU que evalúa la ciencia del clima.'],['Presupuesto de carbono','Cantidad de CO₂ que aún se puede emitir para no pasar de un límite.'],['Sensibilidad climática','Calentamiento que causaría duplicar el CO₂.']],
 test:[
-['¿Qué indica que no es el Sol?',['La estratosfera se enfría','Hay más nubes','Los días son más cortos'],0,'Con más sol se calentaría también.'],
+['¿Qué indica que no es el Sol?',['La estratosfera se enfría','Hay menos volcanes activos','Los días son más cortos'],0,'Con más sol se calentaría también.'],
 ['¿Dónde va la mayor parte del calor extra?',['Al aire','Al océano','Al suelo'],1,'Cerca del 90 %.'],
 ['¿Quién encabeza las emisiones acumuladas desde 1850?',['China','India','Estados Unidos'],2,'China va primera en el total anual.'],
 ['¿Cuánto emiten los volcanes frente a nosotros?',['Alrededor del 1 %','Lo mismo','Diez veces más'],0,'Es una fracción pequeña.'],
-['¿Por qué un año a 1,55 °C no rompe por sí solo el Acuerdo de París?',['Porque no es verdad','Porque cuenta una media larga','Porque se anuló'],1,'Se mira un periodo de unos veinte años.'],
-['¿Qué parte sigue más discutida?',['Si hay calentamiento','Si influye el CO₂','Cuánto calentará duplicar el CO₂'],2,'Las nubes añaden incertidumbre.']],
+['¿Por qué un año a 1,55 °C no rompe por sí solo el Acuerdo de París?',['Porque no es verdad','Porque cuenta una media larga','Porque el acuerdo se anuló en 2025'],1,'Se mira un periodo de unos veinte años.'],
+['¿Qué parte sigue más discutida?',['Si hay calentamiento','Si el CO₂ influye en la temperatura','Cuánto calentará duplicar el CO₂'],2,'Las nubes añaden incertidumbre.']],
 fuentes:[['El estado del clima en 2026. Organización Meteorológica Mundial','https://public.wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts'],['Cambio climático 2021: bases físicas. IPCC','https://www.ipcc.ch/report/ar6/wg1/'],['Análisis de las emisiones de CO₂ en 2026. Carbon Brief','https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-iran-conflict-hits-oil-use'],['El año 2025 volvió a batir récords de temperatura en España. MITECO','https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/junio/el-ano-2025-volvio-a-batir-records-de-temperatura-en-espana.html'],['Global Carbon Project','https://www.globalcarbonproject.org/']]})
 
 ampliar('04.07',{minutos:45,revisada:'2026-12-30',
@@ -248,10 +248,10 @@ vocabulario:[['Mitigación','Reducción de las emisiones o aumento de su absorci
 test:[
 ['¿Qué medida es de adaptación?',['Cerrar una central de carbón','Un aviso de ola de calor','Un impuesto al CO₂'],1,'Reduce el daño, no la causa.'],
 ['¿Hacia qué calentamiento llevan las políticas actuales?',['Unos 2,8 °C','0,5 °C','Unos 6 °C'],0,'Cálculo del programa ambiental de la ONU en 2026.'],
-['¿Qué ocurrió en Antalya?',['Se prohibió el petróleo','Se canceló la cumbre','No se adoptó el gran texto final'],2,'Al menos 32 países lo rechazaron.'],
-['¿Cómo funciona el Acuerdo de París?',['Cada país presenta su plan','La ONU pone multas','Decide un juez'],0,'Los planes se revisan cada cinco años.'],
+['¿Qué ocurrió en Antalya?',['Se prohibió el petróleo desde 2030','Se canceló la cumbre','No se adoptó el gran texto final'],2,'Al menos 32 países lo rechazaron.'],
+['¿Cómo funciona el Acuerdo de París?',['Cada país presenta su plan','La ONU multa a quien no cumple','Decide un juez'],0,'Los planes se revisan cada cinco años.'],
 ['¿Qué redujo las muertes por ciclones en Bangladés?',['Mover el país','Refugios y avisos','Menos ciclones'],1,'La organización salva vidas.'],
-['¿Qué enseñaron los chalecos amarillos?',['Que nadie quiere aire limpio','Que no hay impuestos','Que importa quién soporta el coste'],2,'Una medida injusta pierde apoyo.']],
+['¿Qué enseñaron los chalecos amarillos?',['Que a nadie le importa el aire limpio','Que no hay impuestos','Que importa quién soporta el coste'],2,'Una medida injusta pierde apoyo.']],
 fuentes:[['Resultados de la COP31. Carbon Brief','https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-'],['Emissions Gap Report 2026. PNUMA','https://www.unep.org/emissions-gap-report-2026'],['Cambio climático 2023: informe de síntesis. IPCC','https://www.ipcc.ch/report/ar6/syr/'],['El Acuerdo de París. ONU','https://unfccc.int/es/acerca-de-las-ndc/el-acuerdo-de-paris']]})
 
 ampliar('04.08',{minutos:45,revisada:'2026-12-30',
@@ -285,9 +285,9 @@ test:[
 ['¿Qué necesita un ciclón para formarse?',['Mar cálido','Montañas','Aire muy seco'],0,'De él saca la energía.'],
 ['¿Qué mide la escala Saffir-Simpson?',['La lluvia','El viento','Los muertos'],1,'Por eso puede engañar.'],
 ['¿Qué haces si hay medio metro de agua en la calle?',['Cruzar despacio','Bajar al garaje','No cruzar'],2,'El agua puede arrastrar el coche.'],
-['¿Qué mostró Amartya Sen?',['Que puede haber hambre con comida disponible','Que la sequía no existe','Que el hambre es solo del clima'],0,'Cuenta poder comprarla.'],
+['¿Qué mostró Amartya Sen?',['Que puede haber hambre con comida disponible','Que la sequía no existe','Que el hambre depende únicamente del clima'],0,'Cuenta poder comprarla.'],
 ['¿Qué riesgo natural mata más en España?',['Los terremotos','El calor','Los volcanes'],1,'Sus muertes son menos visibles.'],
-['¿Qué dice un estudio de atribución?',['Quién es el culpable','Cuándo será el próximo','Cuánto cambió la probabilidad o intensidad'],2,'No habla de una causa única.']],
+['¿Qué dice un estudio de atribución?',['Qué gobierno es el culpable del desastre','Cuándo será el próximo','Cuánto cambió la probabilidad o intensidad'],2,'No habla de una causa única.']],
 fuentes:[['Ciclones tropicales. Organización Meteorológica Mundial','https://wmo.int/topics/tropical-cyclone'],['Avisos meteorológicos. AEMET','https://www.aemet.es/es/eltiempo/prediccion/avisos'],['World Weather Attribution','https://www.worldweatherattribution.org/'],['Sen, A. (1981). Poverty and Famines']]})
 
 ampliar('04.09',{minutos:40,
@@ -320,10 +320,10 @@ vocabulario:[['Peligro','Fenómeno que puede causar daño.'],['Exposición','Per
 test:[
 ['Un huracán pasa por un mar sin barcos ni islas. ¿Hay desastre?',['Sí, siempre','No, falta exposición','Solo si es de categoría 5'],1,'No hay nadie en el camino.'],
 ['¿Qué factor cambia al no construir en un cauce?',['La exposición','El peligro','La lluvia'],0,'El fenómeno sigue siendo el mismo.'],
-['¿Qué mostró Klinenberg en Chicago?',['Que el calor no mata','Que falló el río','Que el aislamiento social aumenta las muertes'],2,'El barrio con vida de calle resistió mejor.'],
-['¿Qué parte del aviso se olvida a menudo?',['Que la gente sepa qué hacer','La televisión','El color del mapa'],0,'Sin acción, el aviso no sirve.'],
+['¿Qué mostró Klinenberg en Chicago?',['Que el calor solo mata en países pobres','Que falló el río','Que el aislamiento social aumenta las muertes'],2,'El barrio con vida de calle resistió mejor.'],
+['¿Qué parte del aviso se olvida a menudo?',['Que la gente sepa qué hacer','La televisión','Elegir bien el color del mapa'],0,'Sin acción, el aviso no sirve.'],
 ['¿Quién pierde una parte mayor de lo que tiene?',['Los más ricos','Los pobres','Todos por igual'],1,'Aunque su pérdida en dinero sea menor.'],
-['¿Qué respondió Rousseau sobre Lisboa?',['Que fue un castigo','Que era mentira','Que las casas las hizo la gente'],2,'Señaló la parte humana del desastre.']],
+['¿Qué respondió Rousseau sobre Lisboa?',['Que fue un castigo por los pecados','Que era mentira','Que las casas las hizo la gente'],2,'Señaló la parte humana del desastre.']],
 fuentes:[['Marco de Sendái. Oficina de la ONU para la Reducción del Riesgo de Desastres','https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030'],['Zonas inundables. Ministerio para la Transición Ecológica','https://www.miteco.gob.es/es/agua/temas/gestion-de-los-riesgos-de-inundacion/snczi.html'],['Wisner, B., Blaikie, P., Cannon, T. y Davis, I. (2004). At Risk'],['Klinenberg, E. (2002). Heat Wave']]})
 
 ampliar('04.10',{minutos:45,
@@ -355,8 +355,8 @@ vocabulario:[['Indicador climático','Resto natural o escrito que informa del cl
 test:[
 ['¿Qué archivo guarda aire antiguo?',['El hielo','Los anillos de árbol','Los documentos'],0,'Quedó atrapado en burbujas.'],
 ['¿Qué pasó con el pueblo maya?',['Desapareció','Sigue existiendo','Emigró a Europa'],1,'Son millones de personas.'],
-['¿Qué muestra la República neerlandesa en el siglo XVII?',['Que no hizo frío','Que el clima no importa','Que el mismo frío tuvo resultados distintos'],2,'Vivió una gran época.'],
+['¿Qué muestra la República neerlandesa en el siglo XVII?',['Que allí no hizo frío durante ese siglo','Que el clima no importa','Que el mismo frío tuvo resultados distintos'],2,'Vivió una gran época.'],
 ['¿Qué comían cada vez más los vikingos de Groenlandia?',['Foca','Arroz','Solo vaca'],0,'Lo muestran los huesos.'],
-['¿Qué hace falta para defender una causa climática?',['Que suene bien','Fechas, mecanismo y comparación','Un solo árbol'],1,'Coincidir no basta.'],
+['¿Qué hace falta para defender una causa climática?',['Que coincidan dos fechas sueltas','Fechas, mecanismo y comparación','Un solo árbol'],1,'Coincidir no basta.'],
 ['¿Qué causó el año sin verano?',['Una guerra','Una peste','El volcán Tambora'],2,'Su ceniza y sus gases enfriaron el planeta.']],
 fuentes:[['Pequeña Edad de Hielo. Wikipedia','https://es.wikipedia.org/wiki/Peque%C3%B1a_Edad_de_Hielo'],['Parker, G. (2013). El siglo maldito'],['Paleoclimatology. NOAA','https://www.ncei.noaa.gov/products/paleoclimatology'],['Diamond, J. (2005). Colapso'],['Degroot, D. y otros (2021). Towards a rigorous understanding of societal responses to climate change','https://www.nature.com/articles/s41586-021-03190-2']]})

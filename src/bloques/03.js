@@ -26,11 +26,11 @@ abierta:{p:'¿Qué enseña la historia de Wegener y Tharp sobre cómo cambia la 
 resumen:['La litosfera está rota en placas que se mueven.','Se separan, chocan o se rozan.','El fondo oceánico dio las pruebas decisivas.','Unos centímetros al año cambian el planeta.'],
 vocabulario:[['Litosfera','Capa rígida formada por la corteza y la parte superior del manto.'],['Subducción','Hundimiento de una placa bajo otra.'],['Dorsal','Cordillera submarina donde nace corteza.'],['Pangea','Supercontinente que reunió casi todas las tierras.'],['Falla','Fractura con desplazamiento de los bloques.']],
 test:[
-['¿Cómo conocemos el interior de la Tierra?',['Por pozos hasta el núcleo','Por las ondas de los terremotos','Por satélites con rayos X'],1,'Cambian según el material.'],
+['¿Cómo conocemos el interior de la Tierra?',['Por pozos perforados hasta el núcleo','Por las ondas de los terremotos','Por satélites con rayos X'],1,'Cambian según el material.'],
 ['¿Qué ocurre en la dorsal atlántica?',['Nace corteza','Se destruye corteza','Chocan dos continentes'],0,'Las placas se separan.'],
-['¿Qué le faltaba a Wegener?',['Fósiles','Un mapa','Un mecanismo convincente'],2,'No supo decir qué movía los continentes.'],
-['¿Qué formó el Himalaya?',['El choque de India con Asia','Un volcán','El hielo'],0,'Las dos placas eran continentales.'],
-['¿A qué se parece la velocidad de las placas?',['A la de un coche','Al crecimiento de las uñas','A la de un río'],1,'Son unos centímetros al año.'],
+['¿Qué le faltaba a Wegener?',['Fósiles','Fósiles iguales en dos continentes','Un mecanismo convincente'],2,'No supo decir qué movía los continentes.'],
+['¿Qué formó el Himalaya?',['El choque de India con Asia','El choque de África con Europa','El hielo'],0,'Las dos placas eran continentales.'],
+['¿A qué se parece la velocidad de las placas?',['A la de una persona que pasea','Al crecimiento de las uñas','A la de un río'],1,'Son unos centímetros al año.'],
 ['¿Qué tipo de límite es San Andrés?',['Divergente','De subducción','Transformante'],2,'Los bloques se deslizan de lado.']],
 fuentes:[['This Dynamic Earth. Servicio Geológico de Estados Unidos','https://pubs.usgs.gov/gip/dynamic/dynamic.html'],['Tectónica de placas. Wikipedia','https://es.wikipedia.org/wiki/Tect%C3%B3nica_de_placas'],['Tarbuck, E. y Lutgens, F. (2013). Ciencias de la Tierra'],['Felt, H. (2012). Soundings: The Story of Marie Tharp']]})
 
@@ -63,10 +63,10 @@ resumen:['Magnitud e intensidad miden cosas distintas.','La construcción decide
 vocabulario:[['Magnitud','Medida de la energía liberada por un terremoto.'],['Intensidad','Medida de los efectos en un lugar.'],['Epicentro','Punto de la superficie situado sobre el origen.'],['Réplica','Temblor posterior al principal.'],['Flujo piroclástico','Nube muy caliente de gas y ceniza que baja por un volcán.']],
 test:[
 ['¿Qué cambia de un pueblo a otro en el mismo terremoto?',['La magnitud','La intensidad','La fecha'],1,'La magnitud es única.'],
-['¿Por qué hubo menos muertos en Chile que en Haití en 2010?',['Mejor construcción','Menos energía','Fue de noche'],0,'Liberó mucha más energía.'],
+['¿Por qué hubo menos muertos en Chile que en Haití en 2010?',['Mejor construcción','Un terremoto con menos energía','Fue de noche'],0,'Liberó mucha más energía.'],
 ['¿Qué causó la mayoría de muertes en Japón en 2011?',['Los incendios','La caída de rascacielos','El tsunami'],2,'Los edificios resistieron bien.'],
 ['¿Qué volcanes suelen ser más explosivos?',['Los de magma espeso','Los de magma fluido','Los submarinos'],0,'El gas queda atrapado.'],
-['¿Qué haces si notas un temblor largo en la playa?',['Miro el mar','Subo a un lugar alto','Espero la sirena'],1,'Puede llegar un tsunami en minutos.'],
+['¿Qué haces si notas un temblor largo en la playa?',['Espero la sirena en la orilla','Subo a un lugar alto','Espero la sirena'],1,'Puede llegar un tsunami en minutos.'],
 ['¿Qué puede hacer una alerta sísmica?',['Evitar el terremoto','Predecirlo un mes antes','Avisar con segundos'],2,'Detecta las primeras ondas.']],
 fuentes:[['Earthquake Hazards Program. Servicio Geológico de Estados Unidos','https://www.usgs.gov/programs/earthquake-hazards'],['Instituto Geográfico Nacional: sismología','https://www.ign.es/web/ign/portal/sis-area-sismicidad'],['Global Volcanism Program. Smithsonian','https://volcano.si.edu/'],['Musson, R. (2012). The Million Death Quake']]})
 
@@ -101,7 +101,7 @@ test:[
 ['¿Qué roca tiene cristales visibles porque se enfrió despacio?',['El granito','El basalto','La arcilla'],0,'Se formó en el interior.'],
 ['¿Qué diferencia hay entre meteorizar y erosionar?',['Son lo mismo','Erosionar mueve el material','Meteorizar solo lo hace el viento'],1,'La meteorización lo altera en su sitio.'],
 ['¿Dónde esperas encontrar cuevas?',['En granito','En arcilla','En caliza'],2,'El agua la disuelve.'],
-['¿Qué indica un canto muy redondeado?',['Que ha viajado mucho','Que es nuevo','Que es volcánico'],0,'Los golpes lo pulen.'],
+['¿Qué indica un canto muy redondeado?',['Que ha viajado mucho','Que es nuevo','Que lo expulsó un volcán'],0,'Los golpes lo pulen.'],
 ['¿Dónde suele salir una fuente?',['En la cima del granito','Entre caliza y arcilla','En una playa'],1,'El agua no atraviesa la arcilla.'],
 ['¿Qué dedujo Hutton?',['Que la Tierra tiene 6000 años','Que las montañas no cambian','Que la Tierra es antiquísima'],2,'Hacían falta varios ciclos.']],
 fuentes:[['Instituto Geológico y Minero de España','https://www.igme.es/'],['Erosión. Wikipedia','https://es.wikipedia.org/wiki/Erosi%C3%B3n'],['Strahler, A. (2013). Geografía física'],['Gutiérrez Elorza, M. (2008). Geomorfología']]})
@@ -135,11 +135,11 @@ abierta:{p:'«Los países montañosos son pobres». Discute la frase.',rubrica:[
 resumen:['Hay cordilleras jóvenes, antiguas, escudos y llanuras.','Las jóvenes siguen los choques de placas.','El relieve reparte lluvia, agua y minerales.','Influye en la vida, pero no la decide.'],
 vocabulario:[['Escudo','Zona muy antigua y estable de la corteza continental.'],['Meseta','Terreno elevado y bastante llano.'],['Cuenca sedimentaria','Zona hundida que se llena de sedimentos.'],['Sombra de lluvia','Zona seca situada tras una montaña.'],['Determinismo','Idea de que el medio decide cómo es una sociedad.']],
 test:[
-['¿Qué rasgo indica una cordillera joven?',['Colinas suaves','Picos altos y terremotos','Falta de rocas'],1,'Las placas siguen chocando.'],
+['¿Qué rasgo indica una cordillera joven?',['Colinas suaves y sin terremotos','Picos altos y terremotos','Falta de rocas'],1,'Las placas siguen chocando.'],
 ['¿Dónde buscarías hierro muy antiguo?',['En un escudo','En una playa','En un volcán actual'],0,'Allí están las rocas más viejas.'],
 ['¿Qué cima está más lejos del centro de la Tierra?',['El Everest','El Mont Blanc','El Chimborazo'],2,'La Tierra se abulta en el ecuador.'],
-['¿Qué es la sombra de lluvia?',['La zona seca tras una montaña','Una nube baja','Una noche nublada'],0,'El aire ya ha descargado.'],
-['¿Qué muestra el caso suizo?',['Que no hay montañas ricas','Que el relieve no decide solo','Que la llanura es peor'],1,'Cuentan más factores.'],
+['¿Qué es la sombra de lluvia?',['La zona seca tras una montaña','La sombra que da una nube baja','Una noche nublada'],0,'El aire ya ha descargado.'],
+['¿Qué muestra el caso suizo?',['Que no hay montañas ricas','Que el relieve no decide solo','Que la montaña siempre enriquece'],1,'Cuentan más factores.'],
 ['¿Por qué es alta la media de España?',['Por el Teide','Por los Pirineos','Por la Meseta'],2,'Ocupa gran parte del interior.']],
 fuentes:[['Geological provinces. Servicio Geológico de Estados Unidos','https://www.usgs.gov/'],['Orogénesis. Wikipedia','https://es.wikipedia.org/wiki/Orog%C3%A9nesis'],['Strahler, A. (2013). Geografía física'],['Price, M. (2015). Mountains: A Very Short Introduction']]})
 
@@ -172,12 +172,12 @@ abierta:{p:'Un ayuntamiento quiere construir viviendas en la llanura de inundaci
 resumen:['La cuenca une a todos los que comparten un río.','Excava arriba, transporta en medio y deposita abajo.','El caudal cambia con el clima y las obras.','La llanura de inundación forma parte del río.'],
 vocabulario:[['Cuenca','Territorio cuyas aguas van al mismo río, lago o mar.'],['Divisoria','Línea que separa dos cuencas.'],['Caudal','Cantidad de agua que pasa por un punto en un segundo.'],['Régimen','Variación del caudal a lo largo del año.'],['Endorreica','Cuenca que no desemboca en el mar.']],
 test:[
-['¿Qué separa dos cuencas?',['Una frontera','Una carretera','La divisoria de aguas'],2,'Va por las cumbres.'],
+['¿Qué separa dos cuencas?',['La frontera entre dos países','Una carretera','La divisoria de aguas'],2,'Va por las cumbres.'],
 ['¿Dónde deposita más un río?',['En el tramo bajo','En el nacimiento','En las cascadas'],0,'Pierde fuerza.'],
-['¿Qué indica un gran delta?',['Mucha marea','Muchos sedimentos','Poca lluvia'],1,'El mar no puede llevárselos todos.'],
+['¿Qué indica un gran delta?',['Mareas muy fuertes','Muchos sedimentos','Poca lluvia'],1,'El mar no puede llevárselos todos.'],
 ['Una crecida «de 100 años» tiene una probabilidad de…',['un 1 % cada año','una vez exacta por siglo','un 100 % cada año'],0,'Puede repetirse pronto.'],
-['¿Qué secó gran parte del mar de Aral?',['Un terremoto','El riego del algodón','Una presa en Egipto'],1,'Se desviaron sus dos ríos.'],
-['¿Qué busca Espacio para el Río?',['Secar los ríos','Subir los diques sin fin','Dejar sitio para la crecida'],2,'Reduce el daño dando terreno.']],
+['¿Qué secó gran parte del mar de Aral?',['Un terremoto que abrió el fondo','El riego del algodón','Una presa en Egipto'],1,'Se desviaron sus dos ríos.'],
+['¿Qué busca Espacio para el Río?',['Secar los ríos','Subir todos los diques sin fin','Dejar sitio para la crecida'],2,'Reduce el daño dando terreno.']],
 fuentes:[['Río. Wikipedia','https://es.wikipedia.org/wiki/R%C3%ADo'],['The Water Cycle. Servicio Geológico de Estados Unidos','https://www.usgs.gov/special-topics/water-science-school/science/water-cycle'],['El estado del clima en 2026. Organización Meteorológica Mundial','https://public.wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts'],['Leopold, L. (1994). A View of the River'],['Strahler, A. (2013). Geografía física']]})
 
 ampliar('03.06',{minutos:40,revisada:'2026-12-30',
@@ -210,7 +210,7 @@ vocabulario:[['Balance de masa','Diferencia entre la nieve ganada y el hielo per
 test:[
 ['¿Qué forma tiene un valle glaciar?',['En V','En U','En S'],1,'El hielo ensancha el fondo.'],
 ['¿Qué pasa si se funde hielo que flota?',['El mar apenas sube','El mar sube 65 metros','El mar baja mucho'],0,'Ya desplazaba su peso en agua.'],
-['¿Puede el frente retroceder mientras el hielo baja?',['No, nunca','Solo de noche','Sí, si se funde más de lo que llega'],2,'Son dos cosas distintas.'],
+['¿Puede el frente retroceder mientras el hielo baja?',['No, los dos se mueven siempre a la vez','Solo de noche','Sí, si se funde más de lo que llega'],2,'Son dos cosas distintas.'],
 ['¿Quién calculó los ciclos orbitales?',['Milanković','Wegener','Humboldt'],0,'Explican el ritmo de las glaciaciones.'],
 ['¿Qué ocurre con el agua tras el máximo de fusión?',['Sigue subiendo siempre','Disminuye en verano','Se vuelve salada'],1,'Queda menos hielo que fundir.'],
 ['¿Dónde quedan glaciares en España?',['En Sierra Nevada','En los Picos de Europa','En los Pirineos'],2,'Son muy pequeños.']],
@@ -244,12 +244,12 @@ abierta:{p:'¿Qué harías con un delta que se hunde?',rubrica:['Explico la caus
 resumen:['La playa es arena en movimiento.','Las obras de un tramo afectan al siguiente.','Los deltas necesitan barro del río.','Proteger, adaptarse y retirarse son opciones con costes.'],
 vocabulario:[['Deriva litoral','Transporte de arena a lo largo de la costa.'],['Espigón','Muro que entra en el mar para retener arena o proteger.'],['Ría','Valle fluvial inundado por el mar.'],['Marisma','Terreno bajo que inundan las mareas.'],['Subsidencia','Hundimiento lento del suelo.']],
 test:[
-['¿Qué es una playa en equilibrio?',['Arena que nunca se mueve','Entra tanta arena como sale','Una playa sin olas'],1,'Es un flujo constante.'],
-['¿Por qué se reduce el delta del Ebro?',['Los embalses retienen el barro','Hay demasiadas mareas','Se seca el Mediterráneo'],0,'Además, el suelo se hunde.'],
+['¿Qué es una playa en equilibrio?',['Los granos de arena nunca se mueven','Entra tanta arena como sale','Una playa sin olas'],1,'Es un flujo constante.'],
+['¿Por qué se reduce el delta del Ebro?',['Los embalses retienen el barro','Las mareas son cada vez más altas','Se seca el Mediterráneo'],0,'Además, el suelo se hunde.'],
 ['¿Qué suele causar un espigón?',['Más peces en el río','Menos sal','Erosión al otro lado'],2,'Corta la deriva.'],
-['¿Para qué sirve una duna?',['Reserva arena y frena temporales','Produce mareas','Atrae tormentas'],0,'Es la hucha de la playa.'],
-['¿Qué crea las mareas?',['El viento','La gravedad de la Luna y del Sol','Los ríos'],1,'La Luna influye más.'],
-['¿Por qué sube tanto el mar en partes de Yakarta?',['Por un volcán','Por la lluvia','Porque el suelo también se hunde'],2,'Se extrae agua subterránea.']],
+['¿Para qué sirve una duna?',['Reserva arena y frena temporales','Produce mareas','Aumenta la altura de las mareas'],0,'Es la hucha de la playa.'],
+['¿Qué crea las mareas?',['El viento que sopla de tierra a mar','La gravedad de la Luna y del Sol','Los ríos'],1,'La Luna influye más.'],
+['¿Por qué sube tanto el mar en partes de Yakarta?',['Por un volcán','Porque llueve más que en otros sitios','Porque el suelo también se hunde'],2,'Se extrae agua subterránea.']],
 fuentes:[['Costa. Wikipedia','https://es.wikipedia.org/wiki/Costa'],['El estado del clima en 2026. Organización Meteorológica Mundial','https://public.wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts'],['Ley 22/1988, de Costas. BOE','https://www.boe.es/buscar/act.php?id=BOE-A-1988-18762'],['Masselink, G. y Hughes, M. (2011). Introduction to Coastal Processes and Geomorphology']]})
 
 ampliar('03.08',{minutos:45,
@@ -280,9 +280,9 @@ abierta:{p:'Explica por qué hay un desierto junto al Pacífico en Perú y Chile
 resumen:['El océano reparte calor y suaviza climas.','Los vientos crean giros superficiales.','El agua fría y salada se hunde y mueve la cinta profunda.','Los afloramientos concentran la pesca.'],
 vocabulario:[['Coriolis','Desvío aparente del movimiento por el giro de la Tierra.'],['Afloramiento','Subida de agua profunda, fría y con nutrientes.'],['AMOC','Circulación del Atlántico que lleva calor al norte y agua fría al fondo.'],['Salinidad','Cantidad de sal en el agua.'],['Plataforma continental','Borde sumergido y poco profundo de un continente.']],
 test:[
-['¿Por qué Lisboa es más suave que Nueva York en invierno?',['Está más cerca del Sol','Recibe viento que viene del mar','Tiene más volcanes'],1,'Nueva York recibe aire continental.'],
-['¿Qué crea los grandes giros superficiales?',['El viento, junto con Coriolis','Los terremotos','Los barcos'],0,'Los continentes los limitan.'],
-['¿Qué hace el agua fría en la costa de Atacama?',['Provoca tormentas','Calienta el aire','Impide que el aire suba y llueva'],2,'Solo hay niebla.'],
+['¿Por qué Lisboa es más suave que Nueva York en invierno?',['Está bastante más cerca del ecuador','Recibe viento que viene del mar','Tiene más volcanes'],1,'Nueva York recibe aire continental.'],
+['¿Qué crea los grandes giros superficiales?',['El viento, junto con Coriolis','Los terremotos del fondo del mar','Los barcos'],0,'Los continentes los limitan.'],
+['¿Qué hace el agua fría en la costa de Atacama?',['Provoca tormentas durante todo el año','Calienta el aire','Impide que el aire suba y llueva'],2,'Solo hay niebla.'],
 ['¿Qué ruta abrió Urdaneta?',['La vuelta de Filipinas a México','La de la India','La del Polo Norte'],0,'Fue por el norte del Pacífico.'],
 ['¿Dónde se hunde agua en el Atlántico?',['En el ecuador','Cerca de Groenlandia','En el Caribe'],1,'Es fría y salada.'],
 ['¿Qué parte del calor extra absorbe el océano?',['Un 10 %','La mitad','Cerca del 90 %'],2,'Por eso importa tanto medirlo.']],
@@ -318,11 +318,11 @@ resumen:['El agua dulce disponible es poca y está mal repartida.','El campo usa
 vocabulario:[['Acuífero','Roca o sedimento que almacena y deja pasar agua.'],['Estrés hídrico','Relación entre el agua que se extrae y la que se renueva.'],['Huella hídrica','Agua usada para producir un bien.'],['Agua fósil','Agua subterránea antigua que casi no se recarga.'],['Desalación','Quitar la sal al agua de mar.']],
 test:[
 ['¿Dónde está la mayor parte del agua dulce?',['En los ríos','En el hielo','En las nubes'],1,'Casi el 69 %.'],
-['¿Qué es la escasez económica?',['Hay agua, pero no medios para llevarla','El agua es muy barata','No hay economía'],0,'Faltan inversión y gobierno.'],
+['¿Qué es la escasez económica?',['Hay agua, pero no medios para llevarla','El agua cuesta tan poco que se derrocha','No hay economía'],0,'Faltan inversión y gobierno.'],
 ['¿Quién usa más agua en el mundo?',['Los hogares','La industria','La agricultura'],2,'Cerca del 70 %.'],
-['¿Cuándo no ahorra el goteo?',['Si se amplía la superficie regada','Si llueve','Si se usa de noche'],0,'El total gastado no baja.'],
+['¿Cuándo no ahorra el goteo?',['Si se amplía la superficie regada','Si llueve','Si se riega solamente de noche'],0,'El total gastado no baja.'],
 ['¿Qué ocurre si se bombea demasiado junto al mar?',['Sube el nivel','Entra agua salada','Se forma hielo'],1,'Es la intrusión salina.'],
-['¿Qué encontró Aaron Wolf?',['Una guerra al año por agua','Que no hay datos','Más acuerdos que choques entre países'],2,'Cooperar suele salir más barato.']],
+['¿Qué encontró Aaron Wolf?',['Una guerra entre países cada año por agua','Que no hay datos','Más acuerdos que choques entre países'],2,'Cooperar suele salir más barato.']],
 fuentes:[['Agua potable: 1 de cada 4 personas sin acceso seguro. OMS y UNICEF','https://www.who.int/news/item/26-08-2025-1-in-4-people-globally-still-lack-access-to-safe-drinking-water---who--unicef'],['AQUASTAT. FAO','https://www.fao.org/aquastat/en/'],['Aqueduct. World Resources Institute','https://www.wri.org/aqueduct'],['Acuífero. Wikipedia','https://es.wikipedia.org/wiki/Acu%C3%ADfero'],['Hoekstra, A. (2013). The Water Footprint of Modern Consumer Society']]})
 
 ampliar('03.10',{minutos:40,
@@ -354,9 +354,9 @@ resumen:['El suelo es un sistema vivo y lento de formar.','La erosión se dispar
 vocabulario:[['Humus','Materia orgánica transformada del suelo.'],['Horizonte','Cada capa de un suelo.'],['Desertificación','Degradación de tierras secas por el clima y el uso humano.'],['Salinización','Acumulación de sales en el suelo.'],['Laboreo de conservación','Forma de cultivar que remueve poco la tierra.']],
 test:[
 ['¿Qué capa tiene más humus?',['La roca madre','La capa A','La capa C'],1,'Es la oscura de arriba.'],
-['¿Por qué se agotan muchos suelos de selva al talar?',['Los nutrientes estaban en las plantas','Hace frío','No llueve'],0,'La lluvia lava lo que queda.'],
-['¿Qué pasó en el Dust Bowl?',['Un volcán','Una inundación','Sequía y viento sobre pradera arada'],2,'El suelo salió volando.'],
+['¿Por qué se agotan muchos suelos de selva al talar?',['Los nutrientes estaban en las plantas','El frío impide que crezca la hierba','No llueve'],0,'La lluvia lava lo que queda.'],
+['¿Qué pasó en el Dust Bowl?',['Un volcán','Una inundación del río Misisipi','Sequía y viento sobre pradera arada'],2,'El suelo salió volando.'],
 ['¿Qué causa salinización?',['Regar sin buen drenaje','Plantar setos','Usar abono orgánico'],0,'El agua se evapora y deja la sal.'],
-['¿Qué es la desertificación?',['Dunas que avanzan siempre','Degradación de tierras secas','Un cambio de mapa'],1,'Se puede frenar.'],
+['¿Qué es la desertificación?',['Dunas que avanzan sin remedio','Degradación de tierras secas','Un cambio de mapa'],1,'Se puede frenar.'],
 ['¿Qué reduce más la erosión en una ladera?',['Arar de arriba abajo','Dejarla desnuda','La cubierta vegetal'],2,'Frena las gotas y el agua.']],
 fuentes:[['Portal de suelos. FAO','https://www.fao.org/soils-portal/en/'],['Convención de las Naciones Unidas contra la Desertificación','https://www.unccd.int/'],['Do we only have 60 harvests left? Our World in Data','https://ourworldindata.org/soil-lifespans'],['Montgomery, D. (2007). Dirt. The Erosion of Civilizations'],['Porta, J. y López-Acevedo, M. (2005). Agenda de campo de suelos']]})
