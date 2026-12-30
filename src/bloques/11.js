@@ -206,7 +206,7 @@ test:[
 ['¿Cuántos años se usan para describir un clima?',['Al menos treinta','Cinco','Cien exactos'],0,'Es el periodo de referencia habitual.'],
 ['¿Qué viento explica el mar de nubes canario?',['El cierzo','El alisio','El levante'],1,'Choca con la cara norte de las islas altas.'],
 ['Una DANA descarga más si el mar está…',['helado','en calma','caliente'],2,'Aporta más humedad y energía.']],
-fuentes:[['Récords del verano de 2026. MITECO y AEMET','https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/septiembre/un-verano-de-cuatro-meses-bate-records-de-calor-en--al-menos--si.html'],['Valores climatológicos normales. AEMET','https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos'],['Atlas climático ibérico. AEMET','https://www.aemet.es/es/conocermas/recursos_en_linea/publicaciones_y_estudios/publicaciones/detalles/atlas-climatologico'],['Clima de España. Wikipedia','https://es.wikipedia.org/wiki/Clima_de_Espa%C3%B1a']]})
+fuentes:[['Récords del verano de 2026. MITECO y AEMET','https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/septiembre/un-verano-de-cuatro-meses-bate-records-de-calor-en--al-menos--si.html'],['Valores climatológicos normales. AEMET','https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos'],['Atlas climático ibérico. AEMET'],['Clima de España. Wikipedia','https://es.wikipedia.org/wiki/Clima_de_Espa%C3%B1a']]})
 
 ampliar('11.07',{minutos:40,
 pregunta:'¿Por qué los ríos largos van a Portugal y los cortos al Mediterráneo?',
