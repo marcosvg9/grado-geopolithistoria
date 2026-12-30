@@ -64,7 +64,7 @@ test:[
 ['¿A quién compensó el pago de 1825?',['A los antiguos amos','A los antiguos esclavos','A España'],0,'Haití pagó por su reconocimiento.'],
 ['¿Qué enfermedad golpeó al ejército francés?',['La peste','La fiebre amarilla','La viruela'],1,'Los soldados recién llegados no tenían defensas.'],
 ['¿Qué quería decir Trouillot con «impensable»?',['Que no ocurrió','Que nadie la conocía','Que no encajaba en las ideas europeas'],2,'Los prejuicios impedían entenderla.']],
-fuentes:[['Revolución haitiana. Wikipedia','https://es.wikipedia.org/wiki/Revoluci%C3%B3n_haitiana'],['James, C. L. R. (1938). Los jacobinos negros'],['Trouillot, M.-R. (1995). Silenciando el pasado'],['Haitian Independence. Library of Congress','https://guides.loc.gov/haiti-reference-guide/haitian-revolution']]})
+fuentes:[['Revolución haitiana. Wikipedia','https://es.wikipedia.org/wiki/Revoluci%C3%B3n_haitiana'],['James, C. L. R. (1938). Los jacobinos negros'],['Trouillot, M.-R. (1995). Silenciando el pasado'],['Slavery and the Haitian Revolution. American Historical Association','https://www.historians.org/research-and-publications/remote-teaching-resources/slavery-and-the-haitian-revolution']]})
 
 ampliar('17.03',{minutos:50,
 pregunta:'¿Por qué el imperio español de América se rompió en quince años?',
@@ -135,7 +135,7 @@ test:[
 ['Con la regla del 70, algo que crece un 7 % se duplica en…',['unos 10 años','unos 70 años','unos 49 años'],0,'70 : 7 = 10.'],
 ['¿Qué comparó Kenneth Pomeranz?',['Londres y París','Inglaterra y el delta del Yangtsé','Roma y Atenas'],1,'Buscaba cuándo se separaron.'],
 ['¿Cuándo se nota con claridad la mejora de la vida obrera?',['Antes de 1780','Nunca','Desde mediados del siglo XIX'],2,'Llegaron salarios mayores y obras de saneamiento.']],
-fuentes:[['Revolución Industrial. Wikipedia','https://es.wikipedia.org/wiki/Revoluci%C3%B3n_Industrial'],['1833 Factory Act. The National Archives (Reino Unido)','https://www.nationalarchives.gov.uk/education/resources/1833-factory-act/'],['Allen, R. C. (2009). The British Industrial Revolution in Global Perspective'],['Thompson, E. P. (1963). La formación de la clase obrera en Inglaterra'],['Pomeranz, K. (2000). La gran divergencia']]})
+fuentes:[['Revolución Industrial. Wikipedia','https://es.wikipedia.org/wiki/Revoluci%C3%B3n_Industrial'],['Historia del trabajo infantil y las fábricas. Parlamento británico','https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/factoryact/'],['Allen, R. C. (2009). The British Industrial Revolution in Global Perspective'],['Thompson, E. P. (1963). La formación de la clase obrera en Inglaterra'],['Pomeranz, K. (2000). La gran divergencia']]})
 
 ampliar('17.05',{minutos:45,
 pregunta:'¿Quién consiguió la jornada de ocho horas y cómo?',
