@@ -4,7 +4,7 @@ Web de estudio a escala mundial, europea y española: https://marcosvg9.github.i
 
 ## Qué hay en esta fase
 
-- 110 fichas completas: bloques 01 (método y fuentes), 02 (mapas), 11 (España física), 12 (España humana y regional), 20 (el mundo desde 1991), 29 (España, 1898-1939), 30 (España desde 1939), 33 (elecciones, partidos y opinión), 35 (geopolítica), 39 (Constitución e instituciones) y 40 (territorio, partidos y políticas públicas de España). El resto del índice aparece como «En preparación».
+- 120 fichas completas: bloques 01 (método y fuentes), 02 (mapas), 11 (España física), 12 (España humana y regional), 20 (el mundo desde 1991), 29 (España, 1898-1939), 30 (España desde 1939), 33 (elecciones, partidos y opinión), 35 (geopolítica), 37 (Unión Europea), 39 (Constitución e instituciones) y 40 (territorio, partidos y políticas públicas de España). El resto del índice aparece como «En preparación».
 - Atlas histórico con 18 fechas, del 3000 a. C. a 2026, y las zonas en disputa.
 - Cronología a tres bandas: mundo, Europa y España.
 - Mapas mudos de países, capitales, provincias, comunidades, ríos y relieve.
