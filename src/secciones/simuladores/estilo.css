@@ -1,0 +1,39 @@
+.simuladores h2{margin-top:30px}
+.simuladores .si-elige,.simuladores .si-casilla,.simuladores .caja label{text-transform:none;letter-spacing:0;font:15px system-ui;color:var(--tinta)}
+.simuladores .ancho{overflow-x:auto}
+.simuladores svg text.eje{font-size:13px}
+.si-elige{display:block;margin:16px 0;max-width:640px}
+.si-elige select{display:block;width:100%;margin-top:5px;padding:9px 11px;border:1px solid var(--line);border-radius:7px;background:var(--campo);color:var(--tinta);font:16px system-ui}
+.si-casilla{display:block;margin:12px 0}
+.si-res{position:sticky;top:0;z-index:2;background:var(--papel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:14px 0}
+.si-res p{margin:4px 0}
+.si-dicho{padding:9px 13px;border-radius:7px;border-left:5px solid var(--gris)}
+.si-dicho.bien{border-color:#2a8a4a}
+.si-dicho.mal{border-color:var(--rojo)}
+.si-barra{margin:7px 0;font-size:14px}
+.si-barra>div{position:relative;height:12px;margin-top:4px;background:var(--line);border-radius:4px}
+.si-barra i{display:block;height:100%;background:var(--azul);border-radius:4px}
+.si-barra b{position:absolute;top:-3px;bottom:-3px;width:3px;margin-left:-1px;background:var(--tinta)}
+.si-fila{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 14px;padding:7px 0;border-bottom:1px solid var(--line)}
+.si-fila small{color:var(--gris);font:13px system-ui}
+.si-dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:0 30px}
+.si-voto{display:flex}
+.si-voto button{font:13px system-ui;min-height:36px;padding:6px 10px;border:1px solid var(--line);background:var(--campo);color:var(--tinta);cursor:pointer}
+.si-voto button:first-child{border-radius:7px 0 0 7px}
+.si-voto button:last-child{border-radius:0 7px 7px 0}
+.si-voto button[aria-pressed=true]{color:#fff;font-weight:600}
+.si-voto .v-si[aria-pressed=true]{background:#1f7040}
+.si-voto .v-abs[aria-pressed=true]{background:#5c6670}
+.si-voto .v-no[aria-pressed=true]{background:#a93421}
+.si-retos li{margin:8px 0}
+.si-ops{display:grid;gap:10px;margin:14px 0}
+.si-ops button{text-align:left;font-size:16px;cursor:pointer}
+.si-ops button[aria-pressed=true]{background:var(--boton);color:#fff;opacity:1}
+.simuladores .caja{margin:18px 0}
+.simuladores textarea{width:100%;margin-top:8px;padding:10px;border:1px solid var(--line);border-radius:7px;background:var(--campo);color:var(--tinta);font:16px system-ui;box-sizing:border-box}
+.simuladores .pa-no{fill:var(--azul);fill-opacity:.55;stroke:var(--papel);stroke-width:1}
+.simuladores .pa-fuera{fill:var(--gris);fill-opacity:.18}
+.simuladores .pa-si{fill:var(--rojo);stroke:var(--papel);stroke-width:2}
+.simuladores svg .pa-et{font-weight:600;paint-order:stroke;stroke:var(--papel);stroke-width:4px}
+.simuladores .pa-mia{font-weight:600}
+@media(max-width:800px){.si-res .pie{display:none}.simuladores svg text{font-size:14px}.si-voto{width:100%}.si-voto button{flex:1;min-height:42px}.simuladores .lab-dos>div:last-child{grid-row:1}}
