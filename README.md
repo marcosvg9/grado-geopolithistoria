@@ -12,6 +12,7 @@ Web de estudio a escala mundial, europea y española: https://marcosvg9.github.i
 - Laboratorio con proyección de población, climogramas de 19 ciudades y comparación de proyecciones cartográficas.
 - Taller de fuentes: ocho documentos históricos para comentar, relatos que se contradicen y un gráfico que enseña cómo se exagera un dato.
 - Exámenes de bloque, de ruta y del grado entero, con test y desarrollo, corregidos al final.
+- Profundizar: 24 mecanismos explicados paso a paso, 12 dossiers de temas en debate, 30 biografías, 20 proyectos y 8 líneas de trabajo final.
 - Buscador, tests, repaso espaciado y copia de seguridad del progreso.
 
 ## Uso local
