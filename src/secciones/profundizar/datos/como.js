@@ -118,7 +118,7 @@ como('cpi','La Corte Penal Internacional','Juzga a personas, no a países, y sol
 ['Juicio.','El acusado tiene que estar presente.']],
 'No es el Tribunal Internacional de Justicia, que resuelve pleitos **entre Estados** y está en la misma ciudad, La Haya.',
 ['Un general comete crímenes en un país miembro, pero él es de uno que no lo es. ¿Puede investigarlo?','Sí, porque el hecho ocurrió en territorio de un miembro. Detenerlo es otra cosa.'],
-['36.07','36.06'],[['Corte Penal Internacional','https://www.icc-cpi.int/es'],w('Corte Penal Internacional')])
+['36.07','36.06'],[['Corte Penal Internacional','https://www.icc-cpi.int/'],w('Corte Penal Internacional')])
 
 como('inflacion','La inflación y los tipos de interés','Los precios suben, y un banco central pisa el freno.',[
 ['Se mide.','Se sigue el precio de una cesta de compra. El resultado es el **IPC**.'],
