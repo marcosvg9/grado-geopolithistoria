@@ -32,8 +32,9 @@ const rubrica=(id,l)=>{const m=estado().notas[id+':r']||[];return l.map((r,i)=>`
 function abrir(id){
   const x=datos[id],e=estado(),grupo=de(x.clase),otra=grupo[grupo.findIndex(([k])=>k===id)+1]
   main.innerHTML=`<article class="fa profundizar"><a href="#profundizar/${x.clase}">← ${clases[x.clase][0]}</a><h1>${faEscapar(x.titulo)}</h1>${x.fechas?`<p class="pr-dato">${faEscapar(x.fechas)}</p>`:''}
-  ${cuerpo[x.clase](x,id)}<h2>Sigue por aquí</h2>${x.fichas.map(link).join('')}<h2>Fuentes</h2><ul>${enlacesA(x.fuentes)}</ul>${x.revisada?`<p class="pr-dato">Datos revisados el ${x.revisada.split('-').reverse().join('/')}.</p>`:''}
+  <div id="pr-audio"></div><div id="pr-cuerpo">${cuerpo[x.clase](x,id)}</div><h2>Sigue por aquí</h2>${x.fichas.map(link).join('')}<h2>Fuentes</h2><ul>${enlacesA(x.fuentes)}</ul>${x.revisada?`<p class="pr-dato">Datos revisados el ${x.revisada.split('-').reverse().join('/')}.</p>`:''}
   <p class="actions"><button class="btn" id="pr-hecho" aria-pressed="${!!e.hechos[id]}">${e.hechos[id]?'✓ Hecho':'Marcar como hecho'}</button>${otra?`<a class="suelto" href="#profundizar/${otra[0]}">${faEscapar(otra[1].titulo)} →</a>`:''}</p></article>`
+  cleanup=faAudio($('#pr-audio'),()=>[...main.querySelectorAll('#pr-cuerpo :is(h2,h3,p,li)')])
   $('#pr-hecho').onclick=()=>{const s=estado();if(s.hechos[id])delete s.hechos[id];else s.hechos[id]=reHoy();guardarSeccion('profundizar',s);$('#pr-hecho').textContent=s.hechos[id]?'✓ Hecho':'Marcar como hecho';$('#pr-hecho').setAttribute('aria-pressed',!!s.hechos[id])}
   main.querySelectorAll('[data-nota]').forEach(t=>t.oninput=()=>{const s=estado();s.notas[t.dataset.nota]=t.value;guardarSeccion('profundizar',s)})
   const marcas=[...main.querySelectorAll('[data-r]')]

@@ -54,7 +54,7 @@ context.documentos=documentos
 const indice=embed(vm.runInContext('JSON.stringify(construirIndice(documentos))',context))
 
 // Código que siempre se carga, antes y después del contenido.
-const nucleo=['base','buscador','partes','secciones','progreso','repaso','mapa','ampliadas'].map(f=>read(`src/${f}.js`)).join('\n')
+const nucleo=['base','buscador','partes','secciones','progreso','repaso','mapa','audio','ampliadas'].map(f=>read(`src/${f}.js`)).join('\n')
 const datosBase=`const {blocks,routes}=${embed(JSON.stringify({blocks,routes}))}`
 
 // Qué añade cada sección y dónde. Se ejecuta una vez aquí para no tener que cargarlas al abrir la web.

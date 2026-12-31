@@ -107,6 +107,7 @@ function fichaAmpliada(id){
   ]
   main.innerHTML=`<article class="fa">${back}<label>Ficha ${id} · ${blocks.find(b=>b.id===id.slice(0,2)).name} · ${f.minutos} min</label>
   <h1>${title(id)}</h1><p class="pregunta">${faTexto(f.pregunta)}</p>
+  <div id="fa-audio"></div>
   <aside class="clave"><label>Idea clave</label><p>${faTexto(f.clave)}</p></aside>
   <p class="datos"><strong>Al terminar sabrás</strong></p><ul>${f.objetivos.map(o=>`<li>${faTexto(o)}</li>`).join('')}</ul>
   <p class="datos">${f.requiere.length?`<strong>Conviene saber antes</strong> ${f.requiere.map(faEnlace).join(' · ')}<br>`:''}${f.abre.length?`<strong>Te servirá para</strong> ${f.abre.map(faEnlace).join(' · ')}`:''}</p>
@@ -114,7 +115,8 @@ function fichaAmpliada(id){
   <div class="guia"><details><summary></summary><div>${partes.map(([t],i)=>`<button data-ir="${i}">${i+1} · ${t}</button>`).join('')}</div></details></div>
   ${partes.map(([t,html],i)=>`<section id="fa-${i}"><h2 tabindex="-1">${i+1} · ${t}</h2>${html}</section>`).join('')}
   <p class="fa-fin" style="margin-top:40px"><a class="btn" href="#${next||'repaso'}">${next?'Siguiente · '+title(next):'Ir al repaso'} →</a></p></article>`
-  cleanup=faGuia(id,partes.map(p=>p[0]))
+  const quitarGuia=faGuia(id,partes.map(p=>p[0])),callar=faAudio($('#fa-audio'),()=>[...main.querySelectorAll('.pregunta,.clave p,#fa-1 h2,#fa-1 h3,#fa-1 p,#fa-1 li,#fa-1 tr,#fa-3 h2,#fa-3 h3,#fa-3 li,#fa-6 h2,#fa-6 h3:first-of-type,#fa-6 h3:first-of-type+ul li')])
+  cleanup=()=>{quitarGuia();callar()}
   main.querySelectorAll('[data-ir]').forEach(b=>b.onclick=()=>{
     const s=$('#fa-'+b.dataset.ir)
     $('.guia details').open=false

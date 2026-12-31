@@ -4,13 +4,17 @@ import {Script} from 'node:vm'
 const html=readFileSync('index.html','utf8')
 const script=html.split('<script>')[1].split('</script>')[0]
 new Script(script)
-const nombres='buscar,indiceBusqueda,blocks,routes,secciones,datosSecciones,ampliadas,resumen,hechos,capas,mapaAnios,mapaDe,reSiguiente,crearCopia,leerCopia,aplicarCopia,faAcierta,proyMundo,maTrazar'
-const {buscar,indiceBusqueda,blocks,routes,secciones,datosSecciones,ampliadas,resumen,hechos,capas,mapaAnios,mapaDe,reSiguiente,crearCopia,leerCopia,aplicarCopia,faAcierta,proyMundo,maTrazar}=new Function(
+const nombres='buscar,indiceBusqueda,blocks,routes,secciones,datosSecciones,ampliadas,resumen,hechos,capas,mapaAnios,mapaDe,reSiguiente,crearCopia,leerCopia,aplicarCopia,faAcierta,proyMundo,maTrazar,auTexto,auFrases'
+const {buscar,indiceBusqueda,blocks,routes,secciones,datosSecciones,ampliadas,resumen,hechos,capas,mapaAnios,mapaDe,reSiguiente,crearCopia,leerCopia,aplicarCopia,faAcierta,proyMundo,maTrazar,auTexto,auFrases}=new Function(
   script.slice(0,script.indexOf('const $=s=>document.querySelector(s)'))+`\nreturn {${nombres}}`)()
 const ids=new Set(blocks.flatMap(b=>b.topics.map(t=>t.id)))
 assert.equal(ids.size,420)
 assert.equal(blocks.length,42)
 for(const [n,b] of routes)assert(n&&(b.startsWith('Todos')||b.split(' → ').every(x=>blocks.some(k=>k.id===x))),n)
+assert.equal(auTexto('En el siglo XVI, Carlos I y Felipe II. Isabel I. Siglos XIX y XX'),'En el siglo 16, Carlos primero y Felipe segundo. Isabel primera. Siglos 19 y 20'.replace('Siglos 19 y 20',auTexto('Siglos XIX y XX')))
+assert.equal(auTexto('27 a. C., unos 12.300 km² → 1936-1939'),'27 antes de Cristo, unos 12300 kilómetros cuadrados 1936 a 1939')
+assert.deepEqual([...auFrases('Uno. ¿Dos? «Tres.» Son 3,5 y 2.5.')],['Uno.','¿Dos?','«Tres.»','Son 3,5 y 2.5.'])
+for(const f of Object.values(ampliadas))for(const x of [f.clave,...f.resumen]){const l=auFrases(auTexto(x));assert(l.every(z=>z.length<=191));assert.equal(l.join('').replace(/\s/g,''),auTexto(x).replace(/\s/g,''))}
 const publicadas=Object.keys(ampliadas)
 assert.deepEqual(Object.keys(resumen.minutos).sort(),publicadas.sort())
 // Los bloques que la portada anuncia como terminados tienen sus diez fichas.

@@ -111,3 +111,11 @@
 .mapa-zoom button{width:38px;height:38px;border:1px solid var(--line);border-radius:7px;background:var(--papel);color:var(--tinta);font:18px system-ui}
 #portada svg{display:block;width:100%;margin:10px 0}
 @media(max-width:800px){.fa .escalas{grid-template-columns:1fr}.fa .franja li{grid-template-columns:1fr;gap:0}.fa .pregunta{font-size:18px}.hero h1 br{display:none}}
+.fa .audio{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:14px 0}
+.fa .au-mas{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.fa .au-mas[hidden],.fa .au-voz[hidden]{display:none}
+.fa .audio label{font:14px system-ui;text-transform:none;letter-spacing:0;margin:0;color:var(--gris)}
+.fa .audio select{font:14px system-ui;padding:7px;max-width:180px;border:1px solid var(--line);border-radius:7px;background:var(--papel);color:inherit}
+.fa .audio .pie{margin:0}
+.fa .leyendo{background:var(--suave);box-shadow:0 0 0 6px var(--suave);border-radius:3px}
+@media print{.fa .audio{display:none}}
