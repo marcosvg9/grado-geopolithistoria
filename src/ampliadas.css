@@ -119,3 +119,4 @@
 .fa .audio .pie{margin:0}
 .fa .leyendo{background:var(--suave);box-shadow:0 0 0 6px var(--suave);border-radius:3px}
 @media print{.fa .audio{display:none}}
+.fa .clave .leyendo{background:rgba(255,255,255,.13);box-shadow:0 0 0 6px rgba(255,255,255,.13)}
