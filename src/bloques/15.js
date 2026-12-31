@@ -208,7 +208,7 @@ ampliar('15.07',{minutos:45,
 pregunta:'¿Quién contó que África no tenía historia y por qué?',
 clave:'Lo dijeron filósofos y colonizadores europeos, desde Hegel hasta los gobernantes de Rodesia. Los hechos los desmienten. **Ghana**, **Malí** y **Songhai** controlaron el oro que alimentaba las monedas del Mediterráneo. **Gran Zimbabue** levantó muros de piedra sin mortero de hasta once metros. Fueron Estados africanos, creados por africanos.',
 objetivos:['Situar los grandes reinos del Sahel y del sur.','Explicar el comercio de oro y sal.','Reconocer el uso político de la arqueología.'],
-requiere:['15.03'],abre:['15.08','16.04','17.08'],
+requiere:['15.03'],abre:['15.08','16.04','17.07'],
 lugar:{anio:1279,caja:[-19,-28,42,36],marca:['Imperio de Malí','Gran Zimbabue','Kanem-Bornu','Etiopía','Reino de Benín'],puntos:[[-3.0,16.77,'Tombuctú'],[-0.05,16.27,'Gao'],[30.93,-20.27,'Gran Zimbabue'],[31.24,30.04,'El Cairo'],[4.56,7.48,'Ifé','izq']],pie:'África hacia 1279. Faltan muchos pueblos que el mapa no recoge.'},
 cuando:[['Siglos VIII-XI','Auge de Ghana, llamado también Wagadu.'],['Siglos XI-XV','Construcción de Gran Zimbabue.'],['Hacia 1235','Sundiata funda el Imperio de Malí.'],['1324','Mansa Musa peregrina a La Meca.'],['1352-1353','Ibn Battuta visita Malí.'],['1464-1591','Imperio songhai.'],['1591','Un ejército marroquí vence en Tondibi.'],['1980','Zimbabue toma su nombre de las ruinas.']],
 desarrollo:[
