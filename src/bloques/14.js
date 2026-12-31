@@ -36,7 +36,7 @@ ampliar('14.02',{minutos:50,
 pregunta:'¿En qué se parecía la democracia ateniense a la nuestra?',
 clave:'En la idea de que el pueblo decide y en la igualdad ante la ley. En lo demás era muy distinta. En Atenas los ciudadanos votaban las leyes **en persona** y muchos cargos se daban **por sorteo**. Pero solo participaban los varones adultos libres hijos de atenienses. **Esparta** eligió otro camino: una minoría de guerreros vivía del trabajo de los **ilotas**.',
 objetivos:['Explicar cómo funcionaba la asamblea de Atenas.','Comparar Atenas y Esparta sin tópicos.','Valorar quién quedaba excluido.'],
-requiere:['14.01'],abre:['14.04','14.05','02.01'],
+requiere:['14.01'],abre:['14.04','14.05','32.03'],
 lugar:{anio:-500,caja:[19,34,30,42],marca:['Polis griegas','Imperio persa aqueménida'],puntos:[[23.73,37.97,'Atenas'],[22.43,37.08,'Esparta'],[25.27,37.4,'Delos'],[22.88,37.91,'Corinto','izq'],[23.32,38.32,'Tebas','izq']],pie:'Atenas dominaba el mar. Esparta, el sur del Peloponeso.'},
 cuando:[['594 a. C.','Solón perdona deudas y prohíbe esclavizar por ellas a los atenienses.'],['508 a. C.','Reformas de Clístenes, nace la democracia.'],['461-429 a. C.','Época de Pericles; se paga por ser jurado.'],['431-404 a. C.','Guerra del Peloponeso. Vence Esparta.'],['411 y 404 a. C.','Dos golpes oligárquicos en Atenas.'],['399 a. C.','Un jurado condena a muerte a Sócrates.'],['322 a. C.','Macedonia pone fin a la democracia ateniense.']],
 desarrollo:[

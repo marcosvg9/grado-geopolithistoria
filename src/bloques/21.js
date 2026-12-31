@@ -242,7 +242,7 @@ ampliar('21.08',{minutos:45,
 pregunta:'¿Nació la democracia con la Carta Magna?',
 clave:'No, pero nació una idea útil: el rey también está **sujeto a la ley**. En **1215** unos barones obligaron a Juan de Inglaterra a firmar un pacto que protegía sobre todo sus privilegios. En la misma época, reyes de toda Europa reunían **parlamentos** y **Cortes** para pedir dinero. Las primeras con representantes de ciudades documentadas son las de **León**, en **1188**.',
 objetivos:['Leer la Carta Magna en su contexto.','Comparar asambleas europeas.','Relacionar impuestos y representación.'],
-requiere:['21.04'],abre:['22.06','26.06','02.04'],
+requiere:['21.04'],abre:['22.06','26.06','32.07'],
 lugar:{anio:1279,caja:[-11,36,24,58],marca:['Inglaterra y sus dominios','Francia','Corona de Castilla','Corona de Aragón','Sacro Imperio'],puntos:[[-0.56,51.44,'Runnymede'],[-5.57,42.6,'León','izq'],[2.35,48.86,'París'],[2.17,41.38,'Barcelona']],pie:'Hacia 1279 casi todos los reinos de Occidente reunían alguna asamblea.'},
 cuando:[['930','El Althing de Islandia.'],['1188','Cortes de León con ciudades.'],['1215','Carta Magna.'],['1222','Bula de Oro de Hungría.'],['1265','Simón de Montfort convoca a caballeros y burgueses.'],['1295','Parlamento llamado modelo en Inglaterra.'],['1302','Estados Generales de Francia.'],['1689','Declaración de Derechos inglesa.']],
 desarrollo:[
