@@ -17,7 +17,7 @@ pasos:[
 ['Aceptar una conferencia de las potencias','Es la salida diplomática. Si fracasa, tus generales te culparán del retraso.']],real:0,paso:'Alemania declaró la guerra a Rusia el 1 de agosto y a Francia el 3. El 4 invadió Bélgica y el Reino Unido entró en la guerra.'}],
 nosabian:['Que la guerra duraría más de cuatro años y mataría a millones de personas.','Que el plan contra Francia fracasaría en el Marne.','Que los imperios alemán, austrohúngaro y ruso desaparecerían.'],
 debate:'Unos historiadores, como Fritz Fischer, ponen el peso en Berlín, que aceptó el riesgo y quizá buscó la guerra. Otros, como Christopher Clark, reparten la responsabilidad entre varias capitales que avanzaron como sonámbulas. Casi nadie niega que el apoyo alemán fue decisivo.',
-fuentes:[['Crisis de Julio. Wikipedia en inglés','https://en.wikipedia.org/wiki/July_Crisis'],['Avalon Project, documentos de 1914. Universidad de Yale','https://avalon.law.yale.edu/subject_menus/wwi.asp']]},
+fuentes:[['Crisis de Julio. Wikipedia en inglés','https://en.wikipedia.org/wiki/July_Crisis'],['Causas de la Primera Guerra Mundial. Wikipedia en inglés','https://en.wikipedia.org/wiki/Causes_of_World_War_I']]},
 {id:'1936',t:'Verano de 1936: ¿vender armas a la República española?',ficha:'29.09',quien:'Eres Léon Blum, presidente del Gobierno francés. Diriges un Frente Popular de socialistas y radicales, con apoyo comunista.',
 situacion:'Llevas menos de dos meses en el cargo. El 17 y 18 de julio una parte del ejército español se subleva. El Gobierno de la República es legal y también de Frente Popular.',
 pasos:[
