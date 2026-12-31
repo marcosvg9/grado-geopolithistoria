@@ -1,0 +1,6 @@
+.ex-barra{position:sticky;top:0;display:flex;justify-content:space-between;gap:16px;margin:0 0 18px;padding:10px 0;background:var(--fondo);border-bottom:1px solid var(--line);font:14px system-ui;z-index:2}
+.examenes textarea{display:block;width:100%;margin-top:8px}
+.ex-nota strong{font-size:44px}
+.ex-texto{white-space:pre-wrap;overflow-wrap:anywhere}
+.ex-criterio{display:flex;gap:9px;align-items:baseline;margin:8px 0;text-transform:none;letter-spacing:0;font:16px/1.45 system-ui}
+.examenes .caja>label:not(.ex-criterio){display:block;text-transform:none;letter-spacing:0;font:600 16px/1.45 system-ui}
